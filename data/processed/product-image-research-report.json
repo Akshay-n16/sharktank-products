@@ -1,0 +1,4926 @@
+[
+  {
+    "slug": "blue-pine-foods-s1-e1",
+    "brandName": "Blue Pine Foods",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 120
+  },
+  {
+    "slug": "booz-scooters-s1-e1",
+    "brandName": "Booz Scooters",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 1
+  },
+  {
+    "slug": "heart-up-my-sleeves-s1-e1",
+    "brandName": "Heart Up My Sleeves",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 126
+  },
+  {
+    "slug": "tagz-foods-s1-e2",
+    "brandName": "Tagz Foods",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 102
+  },
+  {
+    "slug": "head-and-heart-s1-e2",
+    "brandName": "Head And Heart",
+    "status": "kept",
+    "imageSourceType": "official-meta",
+    "score": 83
+  },
+  {
+    "slug": "agritourism-s1-e2",
+    "brandName": "Agritourism",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "q-zense-labs-s1-e3",
+    "brandName": "q Zense Labs",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "peeschute-s1-e3",
+    "brandName": "Peeschute",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 104
+  },
+  {
+    "slug": "nocd-s1-e3",
+    "brandName": "NOCD",
+    "status": "kept",
+    "imageSourceType": "official-img",
+    "score": 115
+  },
+  {
+    "slug": "cos-iq-s1-e4",
+    "brandName": "Cos IQ",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 112
+  },
+  {
+    "slug": "jha-ji-achaar-s1-e4",
+    "brandName": "Jha Ji Achaar",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 110
+  },
+  {
+    "slug": "bummer-s1-e4",
+    "brandName": "Bummer",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 116
+  },
+  {
+    "slug": "revamp-moto-s1-e5",
+    "brandName": "Revamp Moto",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 200
+  },
+  {
+    "slug": "hungry-head-s1-e5",
+    "brandName": "Hungry Head",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "shrawani-engineers-s1-e5",
+    "brandName": "Shrawani Engineers",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 1
+  },
+  {
+    "slug": "skippi-ice-pops-s1-e6",
+    "brandName": "Skippi Ice Pops",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 144
+  },
+  {
+    "slug": "menstrupedia-s1-e6",
+    "brandName": "Menstrupedia",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 74
+  },
+  {
+    "slug": "hecoll-s1-e6",
+    "brandName": "Hecoll",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "raising-superstars-s1-e7",
+    "brandName": "Raising Superstars",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 1
+  },
+  {
+    "slug": "torch-it-s1-e7",
+    "brandName": "Torch-it",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 64
+  },
+  {
+    "slug": "kavach-s1-e7",
+    "brandName": "Kavach",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "la-kheer-deli-s1-e7",
+    "brandName": "La Kheer Deli",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 79
+  },
+  {
+    "slug": "beyond-snack-s1-e8",
+    "brandName": "Beyond Snack",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 140
+  },
+  {
+    "slug": "vivalyf-innovations-s1-e8",
+    "brandName": "Vivalyf Innovations",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "motion-breeze-s1-e8",
+    "brandName": "Motion Breeze",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 1
+  },
+  {
+    "slug": "altor-s1-e9",
+    "brandName": "Altor",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "ariro-s1-e9",
+    "brandName": "Ariro",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 132
+  },
+  {
+    "slug": "kabira-handmad-s1-e9",
+    "brandName": "Kabira Handmad",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 92
+  },
+  {
+    "slug": "nuutjob-s1-e10",
+    "brandName": "Nuutjob",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "meatyour-s1-e10",
+    "brandName": "Meatyour",
+    "status": "kept",
+    "imageSourceType": "official-img",
+    "score": 105
+  },
+  {
+    "slug": "event-beep-s1-e10",
+    "brandName": "Event Beep",
+    "status": "kept",
+    "imageSourceType": "official-img",
+    "score": 109
+  },
+  {
+    "slug": "gopal-s56-s1-e11",
+    "brandName": "Gopal's56",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 80
+  },
+  {
+    "slug": "arrcoatsurface-textures-s1-e11",
+    "brandName": "ARRCOATSurface Textures",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 138
+  },
+  {
+    "slug": "farda-s1-e11",
+    "brandName": "Farda",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 80
+  },
+  {
+    "slug": "auli-s1-e12",
+    "brandName": "Auli",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 90
+  },
+  {
+    "slug": "swee-desi-s1-e12",
+    "brandName": "Swee Desi",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 114
+  },
+  {
+    "slug": "loka-s1-e12",
+    "brandName": "LOKA",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 1
+  },
+  {
+    "slug": "annie-s1-e13",
+    "brandName": "Annie",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 84
+  },
+  {
+    "slug": "carragreen-s1-e13",
+    "brandName": "Carragreen",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 206
+  },
+  {
+    "slug": "the-yarn-bazaar-s1-e13",
+    "brandName": "The Yarn Bazaar",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 77
+  },
+  {
+    "slug": "the-renal-project-s1-e14",
+    "brandName": "The Renal Project",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 57
+  },
+  {
+    "slug": "morriko-pure-foods-s1-e14",
+    "brandName": "Morriko Pure Foods",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "good-good-piggy-s1-e14",
+    "brandName": "Good Good Piggy",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "hammer-lifestyle-s1-e15",
+    "brandName": "Hammer Lifestyle",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 110
+  },
+  {
+    "slug": "pntrobotics-s1-e15",
+    "brandName": "PNTRobotics",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "cocofit-s1-e15",
+    "brandName": "Cocofit",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 66
+  },
+  {
+    "slug": "bamboo-india-s1-e16",
+    "brandName": "Bamboo India",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 206
+  },
+  {
+    "slug": "flying-fur-s1-e16",
+    "brandName": "Flying Fur",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "beyond-water-s1-e16",
+    "brandName": "Beyond Water",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 96
+  },
+  {
+    "slug": "let-s-try-s1-e16",
+    "brandName": "Let's Try",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 84
+  },
+  {
+    "slug": "find-your-kicks-india-s1-e17",
+    "brandName": "Find Your Kicks India",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 67
+  },
+  {
+    "slug": "aas-vidyalaya-s1-e17",
+    "brandName": "Aas Vidyalaya",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 76
+  },
+  {
+    "slug": "outbox-s1-e17",
+    "brandName": "Outbox",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 80
+  },
+  {
+    "slug": "road-bounce-s1-e17",
+    "brandName": "Road Bounce",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 94
+  },
+  {
+    "slug": "mommy-s-kitchen-s1-e18",
+    "brandName": "Mommy's Kitchen",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 2
+  },
+  {
+    "slug": "india-hempand-co-s1-e18",
+    "brandName": "India Hempand Co",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 220
+  },
+  {
+    "slug": "otua-s1-e18",
+    "brandName": "Otua",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 44
+  },
+  {
+    "slug": "anthyesti-s1-e18",
+    "brandName": "Anthyesti",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "ethik-s1-e19",
+    "brandName": "Ethik",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "we-stock-s1-e19",
+    "brandName": "We STOCK",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "keto-india-s1-e19",
+    "brandName": "Keto India",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 114
+  },
+  {
+    "slug": "magiclock-s1-e19",
+    "brandName": "Magiclock",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 86
+  },
+  {
+    "slug": "the-state-plate-s1-e20",
+    "brandName": "The State Plate",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 102
+  },
+  {
+    "slug": "bakarmax-s1-e20",
+    "brandName": "Bakarmax",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 60
+  },
+  {
+    "slug": "inacan-s1-e20",
+    "brandName": "INACAN",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "get-a-whey-s1-e21",
+    "brandName": "Get-A-Whey",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 96
+  },
+  {
+    "slug": "sid07designs-s1-e21",
+    "brandName": "Sid07Designs",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "the-quirky-naari-s1-e21",
+    "brandName": "The Quirky Naari",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 104
+  },
+  {
+    "slug": "hair-originals-s1-e22",
+    "brandName": "Hair Originals",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 140
+  },
+  {
+    "slug": "poo-de-cologne-s1-e22",
+    "brandName": "Poo-de-Cologne",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 54
+  },
+  {
+    "slug": "moonshine-s1-e22",
+    "brandName": "Moonshine",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 80
+  },
+  {
+    "slug": "falhari-s1-e22",
+    "brandName": "Falhari",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "namhya-foods-s1-e23",
+    "brandName": "Namhya Foods",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 146
+  },
+  {
+    "slug": "urban-monkey-s1-e23",
+    "brandName": "Urban Monkey",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 114
+  },
+  {
+    "slug": "guardian-gears-s1-e23",
+    "brandName": "Guardian Gears",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 126
+  },
+  {
+    "slug": "modern-myth-s1-e23",
+    "brandName": "Modern Myth",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 69
+  },
+  {
+    "slug": "the-sass-bar-s1-e24",
+    "brandName": "The Sass Bar",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 94
+  },
+  {
+    "slug": "kgagrotech-s1-e24",
+    "brandName": "KGAgrotech",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "nuskha-kitchen-s1-e24",
+    "brandName": "Nuskha Kitchen",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 94
+  },
+  {
+    "slug": "paws-india-s1-e25",
+    "brandName": "Paws India",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 100
+  },
+  {
+    "slug": "sunfox-technologies-s1-e25",
+    "brandName": "Sunfox Technologies",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 98
+  },
+  {
+    "slug": "alpino-s1-e25",
+    "brandName": "Alpino",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 126
+  },
+  {
+    "slug": "isak-fragrances-s1-e26",
+    "brandName": "Isak Fragrances",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 112
+  },
+  {
+    "slug": "julaa-automation-s1-e26",
+    "brandName": "Julaa Automation",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 69
+  },
+  {
+    "slug": "rare-planet-s1-e26",
+    "brandName": "Rare Planet",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 104
+  },
+  {
+    "slug": "theka-coffee-s1-e27",
+    "brandName": "Theka Coffee",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 79
+  },
+  {
+    "slug": "watt-technovations-s1-e27",
+    "brandName": "Watt Technovations",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 57
+  },
+  {
+    "slug": "aliste-technologies-s1-e27",
+    "brandName": "Aliste Technologies",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 64
+  },
+  {
+    "slug": "insurance-samadhan-s1-e27",
+    "brandName": "Insurance Samadhan",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 90
+  },
+  {
+    "slug": "humpy-a2-s1-e28",
+    "brandName": "Humpy A2",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 110
+  },
+  {
+    "slug": "kunafa-world-s1-e28",
+    "brandName": "Kunafa World",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "gold-safe-solutions-s1-e28",
+    "brandName": "Gold Safe Solutions",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 86
+  },
+  {
+    "slug": "wakao-foods-s1-e29",
+    "brandName": "Wakao Foods",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 148
+  },
+  {
+    "slug": "pddfalcon-s1-e29",
+    "brandName": "PDDFalcon",
+    "status": "kept",
+    "imageSourceType": "official-img",
+    "score": 87
+  },
+  {
+    "slug": "play-box-tv-s1-e29",
+    "brandName": "Play Box TV",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 66
+  },
+  {
+    "slug": "sippline-s1-e30",
+    "brandName": "Sippline",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 116
+  },
+  {
+    "slug": "kabaddi-adda-s1-e30",
+    "brandName": "Kabaddi Adda",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 84
+  },
+  {
+    "slug": "shadesof-spring-s1-e30",
+    "brandName": "Shadesof Spring",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 126
+  },
+  {
+    "slug": "scholify-s1-e30",
+    "brandName": "Scholify",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "scrapshala-s1-e31",
+    "brandName": "Scrapshala",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 116
+  },
+  {
+    "slug": "sabjikothi-s1-e31",
+    "brandName": "Sabjikothi",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 98
+  },
+  {
+    "slug": "ayu-rythm-s1-e31",
+    "brandName": "Ayu Rythm",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "astrix-s1-e31",
+    "brandName": "Astrix",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 90
+  },
+  {
+    "slug": "thea-and-sid-s1-e32",
+    "brandName": "Thea And Sid",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "experential-etc-s1-e32",
+    "brandName": "Experential Etc",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 64
+  },
+  {
+    "slug": "grow-fitter-s1-e32",
+    "brandName": "Grow Fitter",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "c3med-tech-s1-e32",
+    "brandName": "C3Med-Tech",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 90
+  },
+  {
+    "slug": "colour-me-mad-cmm-s1-e33",
+    "brandName": "Colour Me Mad-CMM",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 64
+  },
+  {
+    "slug": "mavi-s-s1-e33",
+    "brandName": "Mavi's",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 80
+  },
+  {
+    "slug": "tweek-labs-s1-e33",
+    "brandName": "Tweek Labs",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 57
+  },
+  {
+    "slug": "proxgy-s1-e33",
+    "brandName": "Proxgy",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 72
+  },
+  {
+    "slug": "nomad-food-project-s1-e34",
+    "brandName": "Nomad Food Project",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 118
+  },
+  {
+    "slug": "twee-in-one-s1-e34",
+    "brandName": "Twee In One",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 94
+  },
+  {
+    "slug": "green-protein-s1-e34",
+    "brandName": "Green Protein",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 114
+  },
+  {
+    "slug": "on2cook-s1-e34",
+    "brandName": "On2Cook",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 86
+  },
+  {
+    "slug": "jain-shikanji-s1-e35",
+    "brandName": "Jain Shikanji",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 100
+  },
+  {
+    "slug": "woloo-s1-e35",
+    "brandName": "Woloo",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "elcare-india-s1-e35",
+    "brandName": "Elcare India",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 1
+  },
+  {
+    "slug": "snea-kare-s1-e36",
+    "brandName": "Snea Kare",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 146
+  },
+  {
+    "slug": "french-crown-s1-e36",
+    "brandName": "French Crown",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 110
+  },
+  {
+    "slug": "store-my-goods-s1-e36",
+    "brandName": "Store My Goods",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 84
+  },
+  {
+    "slug": "devnagri-s1-e36",
+    "brandName": "Devnagri",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "wit-blox-s1-e0",
+    "brandName": "Wit Blox",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 106
+  },
+  {
+    "slug": "kineer-s1-e0",
+    "brandName": "Kineer",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "pi-chem-s1-e0",
+    "brandName": "Pi Chem",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "clensta-s1-e0",
+    "brandName": "Clensta",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 112
+  },
+  {
+    "slug": "infiniti-insects-s1-e0",
+    "brandName": "Infiniti Insects",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 79
+  },
+  {
+    "slug": "ashwa-pro-s1-e0",
+    "brandName": "Ashwa Pro",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 94
+  },
+  {
+    "slug": "mine4nine-s1-e0",
+    "brandName": "Mine4Nine",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 216
+  },
+  {
+    "slug": "studio-beej-s1-e0",
+    "brandName": "Studio Beej",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 96
+  },
+  {
+    "slug": "sattuz-s1-e0",
+    "brandName": "Sattuz",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 142
+  },
+  {
+    "slug": "scintiglo-s1-e0",
+    "brandName": "Scintiglo",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "glii-s1-e0",
+    "brandName": "Glii",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "stanlee-india-s1-e0",
+    "brandName": "Stanlee India",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "space-kidz-india-s1-e0",
+    "brandName": "Space Kidz India",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "urban-naps-s1-e0",
+    "brandName": "Urban Naps",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "gizmoswala-s1-e0",
+    "brandName": "Gizmoswala",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 104
+  },
+  {
+    "slug": "zypp-electric-s1-e0",
+    "brandName": "Zypp Electric",
+    "status": "brand-visual-placeholder",
+    "reason": "HTTP 200 text/html",
+    "candidateCount": 2
+  },
+  {
+    "slug": "picsniff-s1-e0",
+    "brandName": "Picsniff",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "deciwood-s1-e0",
+    "brandName": "Deciwood",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 210
+  },
+  {
+    "slug": "happy-bar-s1-e0",
+    "brandName": "Happy Bar",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "tathastulive-s1-e0",
+    "brandName": "Tathastulive",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "bandsand-cups-s1-e0",
+    "brandName": "Bandsand Cups",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 80
+  },
+  {
+    "slug": "my-wealth-protector-s1-e0",
+    "brandName": "My Wealth Protector",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 69
+  },
+  {
+    "slug": "the-iris-s1-e0",
+    "brandName": "The Iris",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "canebot-s1-e0",
+    "brandName": "Canebot",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 84
+  },
+  {
+    "slug": "oye-delhi-oye-s1-e0",
+    "brandName": "Oye Delhi Oye",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 69
+  },
+  {
+    "slug": "inali-assistive-tech-s1-e0",
+    "brandName": "Inali Assistive Tech",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 60
+  },
+  {
+    "slug": "meera-s-celebrations-s1-e0",
+    "brandName": "Meera's Celebrations",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "artment-s1-e0",
+    "brandName": "Artment",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 196
+  },
+  {
+    "slug": "powertree-s1-e0",
+    "brandName": "Powertree",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "eume-s1-e0",
+    "brandName": "Eume",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 100
+  },
+  {
+    "slug": "hoovu-s2-e1",
+    "brandName": "Hoovu",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 222
+  },
+  {
+    "slug": "dorji-s2-e1",
+    "brandName": "Dorji",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 132
+  },
+  {
+    "slug": "recode-s2-e1",
+    "brandName": "Recode",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 112
+  },
+  {
+    "slug": "very-much-indian-s2-e2",
+    "brandName": "Very Much Indian",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 236
+  },
+  {
+    "slug": "watchout-wearables-s2-e2",
+    "brandName": "Watchout Wearables",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 114
+  },
+  {
+    "slug": "soup-x-s2-e2",
+    "brandName": "Soup X",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "atmosphere-s2-e3",
+    "brandName": "ATMOSPHERE",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 206
+  },
+  {
+    "slug": "stage-s2-e3",
+    "brandName": "Stage",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "girgit-s2-e3",
+    "brandName": "Girgit",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "gear-head-motors-s2-e4",
+    "brandName": "Gear Head Motors",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 67
+  },
+  {
+    "slug": "patil-kaki-s2-e4",
+    "brandName": "Patil Kaki",
+    "status": "kept",
+    "imageSourceType": "official-meta",
+    "score": 159
+  },
+  {
+    "slug": "brandsdaddy-s2-e4",
+    "brandName": "Brandsdaddy",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 94
+  },
+  {
+    "slug": "winston-s2-e5",
+    "brandName": "Winston",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 196
+  },
+  {
+    "slug": "flatheads-s2-e5",
+    "brandName": "Flatheads",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "organic-smokes-s2-e5",
+    "brandName": "Organic Smokes",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 146
+  },
+  {
+    "slug": "tea-fit-s2-e6",
+    "brandName": "Tea Fit",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "haqdarshak-s2-e6",
+    "brandName": "Haqdarshak",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 60
+  },
+  {
+    "slug": "bhaskar-s-puranpoli-ghar-s2-e6",
+    "brandName": "Bhaskar's Puranpoli Ghar",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "gunjan-apps-studios-s2-e7",
+    "brandName": "Gunjan Apps Studios",
+    "status": "kept",
+    "imageSourceType": "official-img",
+    "score": 125
+  },
+  {
+    "slug": "the-simply-salad-s2-e7",
+    "brandName": "The Simply Salad",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "ayu-synk-s2-e7",
+    "brandName": "Ayu Synk",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "atypical-advantage-s2-e8",
+    "brandName": "Atypical Advantage",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 90
+  },
+  {
+    "slug": "house-of-chikankari-s2-e8",
+    "brandName": "House Of Chikankari",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 104
+  },
+  {
+    "slug": "magic-of-memories-s2-e8",
+    "brandName": "Magic Of Memories",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 104
+  },
+  {
+    "slug": "paradyes-s2-e9",
+    "brandName": "Paradyes",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 110
+  },
+  {
+    "slug": "nestroots-s2-e9",
+    "brandName": "Nestroots",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 110
+  },
+  {
+    "slug": "zillionaire-s2-e10",
+    "brandName": "Zillionaire",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "credmate-s2-e10",
+    "brandName": "Credmate",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "freebowler-s2-e10",
+    "brandName": "Freebowler",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "abcsports-and-fitness-s2-e11",
+    "brandName": "ABCSports&Fitness",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "primebook-s2-e11",
+    "brandName": "Primebook",
+    "status": "kept",
+    "imageSourceType": "official-img",
+    "score": 117
+  },
+  {
+    "slug": "daily-dump-s2-e11",
+    "brandName": "Daily Dump",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 100
+  },
+  {
+    "slug": "ghar-soaps-s2-e12",
+    "brandName": "Ghar Soaps",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 102
+  },
+  {
+    "slug": "janitri-s2-e12",
+    "brandName": "Janitri",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 74
+  },
+  {
+    "slug": "jaipur-watch-company-s2-e12",
+    "brandName": "Jaipur Watch Company",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 218
+  },
+  {
+    "slug": "inside-fpv-s2-e13",
+    "brandName": "Inside FPV",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 184
+  },
+  {
+    "slug": "angrakhaa-s2-e13",
+    "brandName": "Angrakhaa",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 94
+  },
+  {
+    "slug": "diabexy-s2-e13",
+    "brandName": "Diabexy",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 204
+  },
+  {
+    "slug": "kyari-s2-e14",
+    "brandName": "Kyari",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 64
+  },
+  {
+    "slug": "mopp-foods-s2-e14",
+    "brandName": "Mopp Foods",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 88
+  },
+  {
+    "slug": "econiture-s2-e14",
+    "brandName": "Econiture",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 124
+  },
+  {
+    "slug": "dobiee-s2-e15",
+    "brandName": "Dobiee",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 80
+  },
+  {
+    "slug": "fast-beetle-s2-e15",
+    "brandName": "Fast Beetle",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "pflow-s2-e15",
+    "brandName": "Pflow",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 64
+  },
+  {
+    "slug": "vsmani-s2-e16",
+    "brandName": "VSMani",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "sepal-s2-e16",
+    "brandName": "Sepal",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 194
+  },
+  {
+    "slug": "solinas-s2-e16",
+    "brandName": "Solinas",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "avimee-herbal-s2-e17",
+    "brandName": "Avimee Herbal",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 192
+  },
+  {
+    "slug": "eyenic-s2-e17",
+    "brandName": "eyenic",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 60
+  },
+  {
+    "slug": "ekatra-s2-e17",
+    "brandName": "ekatra",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "raasa-s2-e18",
+    "brandName": "Raasa",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 82
+  },
+  {
+    "slug": "neo-motion-s2-e18",
+    "brandName": "Neo Motion",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "licksters-s2-e18",
+    "brandName": "licksters",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 74
+  },
+  {
+    "slug": "sayonara-s2-e18",
+    "brandName": "Sayonara",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "pmv-s2-e19",
+    "brandName": "PMV",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 78
+  },
+  {
+    "slug": "spice-story-s2-e19",
+    "brandName": "Spice Story",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 57
+  },
+  {
+    "slug": "bullspree-s2-e19",
+    "brandName": "Bullspree",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 54
+  },
+  {
+    "slug": "snitch-s2-e20",
+    "brandName": "Snitch",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 100
+  },
+  {
+    "slug": "portl-s2-e20",
+    "brandName": "Portl",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 108
+  },
+  {
+    "slug": "fat-to-slim-s2-e20",
+    "brandName": "Fat To Slim",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "cheese-cake-and-co-s2-e21",
+    "brandName": "Cheese Cake&Co.",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "dabble-s2-e21",
+    "brandName": "Dabble",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 188
+  },
+  {
+    "slug": "cloud-tailor-s2-e21",
+    "brandName": "Cloud Tailor",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 90
+  },
+  {
+    "slug": "be-unic-s2-e21",
+    "brandName": "Be Unic",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "broomees-s2-e22",
+    "brandName": "Broomees",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 60
+  },
+  {
+    "slug": "ravel-s2-e22",
+    "brandName": "Ravel",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "honey-veda-s2-e22",
+    "brandName": "Honey Veda",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 214
+  },
+  {
+    "slug": "pad-care-s2-e23",
+    "brandName": "Pad Care",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 54
+  },
+  {
+    "slug": "swadeshi-blessings-s2-e23",
+    "brandName": "Swadeshi Blessings",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 124
+  },
+  {
+    "slug": "oll-s2-e23",
+    "brandName": "OLL",
+    "status": "brand-visual-placeholder",
+    "reason": "HTTP 200 text/html",
+    "candidateCount": 2
+  },
+  {
+    "slug": "febris-s2-e23",
+    "brandName": "Febris",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 94
+  },
+  {
+    "slug": "geeani-s2-e24",
+    "brandName": "Geeani",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 47
+  },
+  {
+    "slug": "amore-s2-e24",
+    "brandName": "Amore",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "leafy-affair-s2-e24",
+    "brandName": "Leafy Affair",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "scrap-uncle-s2-e25",
+    "brandName": "Scrap Uncle",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 72
+  },
+  {
+    "slug": "sharma-ji-ki-aata-s2-e25",
+    "brandName": "Sharma Ji Ki Aata",
+    "status": "brand-visual-placeholder",
+    "reason": "HTTP 404 text/html; charset=UTF-8",
+    "candidateCount": 57
+  },
+  {
+    "slug": "manetain-s2-e25",
+    "brandName": "Manetain",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 172
+  },
+  {
+    "slug": "gavin-paris-s2-e26",
+    "brandName": "Gavin Paris",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 116
+  },
+  {
+    "slug": "un-stop-s2-e26",
+    "brandName": "Un Stop",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 1
+  },
+  {
+    "slug": "blue-tea-s2-e26",
+    "brandName": "Blue Tea",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 204
+  },
+  {
+    "slug": "the-green-snack-s2-e27",
+    "brandName": "The Green Snack",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "hobby-india-s2-e27",
+    "brandName": "Hobby India",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 204
+  },
+  {
+    "slug": "flhexible-s2-e27",
+    "brandName": "Flhexible",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 1
+  },
+  {
+    "slug": "up-thrust-s2-e27",
+    "brandName": "Up Thrust",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 74
+  },
+  {
+    "slug": "zoff-s2-e28",
+    "brandName": "Zoff",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 194
+  },
+  {
+    "slug": "desi-toys-s2-e28",
+    "brandName": "Desi Toys",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 79
+  },
+  {
+    "slug": "cloud-worx-s2-e28",
+    "brandName": "Cloud Worx",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 74
+  },
+  {
+    "slug": "mahantam-s2-e29",
+    "brandName": "Mahantam",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 47
+  },
+  {
+    "slug": "mind-peers-s2-e29",
+    "brandName": "Mind Peers",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 84
+  },
+  {
+    "slug": "barosi-s2-e29",
+    "brandName": "Barosi",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "daryaganj-s2-e30",
+    "brandName": "Daryaganj",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "dhruv-vidyut-s2-e30",
+    "brandName": "Dhruv Vidyut",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 57
+  },
+  {
+    "slug": "cellbell-s2-e30",
+    "brandName": "CELLBELL",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 126
+  },
+  {
+    "slug": "tipayi-s2-e31",
+    "brandName": "Tipayi",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 80
+  },
+  {
+    "slug": "digi-qure-s2-e31",
+    "brandName": "Digi Qure",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 86
+  },
+  {
+    "slug": "nirmalaya-s2-e31",
+    "brandName": "Nirmalaya",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 172
+  },
+  {
+    "slug": "pabiben-s2-e32",
+    "brandName": "Pabiben",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 70
+  },
+  {
+    "slug": "homestrap-s2-e32",
+    "brandName": "Homestrap",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 140
+  },
+  {
+    "slug": "u-breathe-s2-e32",
+    "brandName": "u Breathe",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 84
+  },
+  {
+    "slug": "deyor-s2-e32",
+    "brandName": "Deyor",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 90
+  },
+  {
+    "slug": "i-mumz-s2-e33",
+    "brandName": "i Mumz",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 62
+  },
+  {
+    "slug": "the-healthy-binge-s2-e33",
+    "brandName": "The Healthy Binge",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 126
+  },
+  {
+    "slug": "freakins-s2-e33",
+    "brandName": "Freakins",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "perfora-s2-e34",
+    "brandName": "Perfora",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 210
+  },
+  {
+    "slug": "mid-night-angels-by-pc-s2-e34",
+    "brandName": "Mid Night Angels By PC",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 102
+  },
+  {
+    "slug": "cure-see-s2-e34",
+    "brandName": "Cure See",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "medu-lance-s2-e35",
+    "brandName": "Medu Lance",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "cakelicious-s2-e35",
+    "brandName": "Cakelicious",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 47
+  },
+  {
+    "slug": "bowled-io-s2-e35",
+    "brandName": "Bowled.io",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "toyshine-s2-e35",
+    "brandName": "Toyshine",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 194
+  },
+  {
+    "slug": "neuphony-s2-e36",
+    "brandName": "neuphony",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 70
+  },
+  {
+    "slug": "amrutam-s2-e36",
+    "brandName": "Amrutam",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "holo-kitab-s2-e36",
+    "brandName": "Holo Kitab",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 82
+  },
+  {
+    "slug": "zoe-s2-e37",
+    "brandName": "Zoe",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "hornback-s2-e37",
+    "brandName": "Hornback",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 188
+  },
+  {
+    "slug": "malaki-s2-e37",
+    "brandName": "Malaki",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 184
+  },
+  {
+    "slug": "nanoclean-s2-e37",
+    "brandName": "nanoclean",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 88
+  },
+  {
+    "slug": "desmond-ji-s2-e38",
+    "brandName": "Desmond Ji",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 60
+  },
+  {
+    "slug": "cremeitalia-s2-e38",
+    "brandName": "Cremeitalia",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 204
+  },
+  {
+    "slug": "nawgati-s2-e38",
+    "brandName": "nawgati",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 58
+  },
+  {
+    "slug": "swytchd-s2-e38",
+    "brandName": "Swytchd",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 46
+  },
+  {
+    "slug": "glad-ful-s2-e39",
+    "brandName": "Glad Ful",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 202
+  },
+  {
+    "slug": "pharmallama-s2-e39",
+    "brandName": "Pharmallama",
+    "status": "kept",
+    "imageSourceType": "official-meta",
+    "score": 119
+  },
+  {
+    "slug": "crave-raja-foods-s2-e39",
+    "brandName": "Crave Raja Foods",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 95
+  },
+  {
+    "slug": "vaperfume-s2-e39",
+    "brandName": "VAPerfume",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "hood-s2-e40",
+    "brandName": "Hood",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 84
+  },
+  {
+    "slug": "twisting-scoops-s2-e40",
+    "brandName": "Twisting Scoops",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 90
+  },
+  {
+    "slug": "growi-t-s2-e40",
+    "brandName": "GROWi T",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "makino-s2-e41",
+    "brandName": "Makino",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "trunome-s2-e41",
+    "brandName": "Trunome",
+    "status": "kept",
+    "imageSourceType": "official-meta",
+    "score": 73
+  },
+  {
+    "slug": "wol3d-s2-e41",
+    "brandName": "Wol3D",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 47
+  },
+  {
+    "slug": "what-s-up-wellness-s2-e41",
+    "brandName": "What's Up Wellness",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 208
+  },
+  {
+    "slug": "proost-beer-s2-e42",
+    "brandName": "Proost Beer",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "dr-cubes-s2-e42",
+    "brandName": "Dr Cubes",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 64
+  },
+  {
+    "slug": "metro-ride-s2-e42",
+    "brandName": "Metro Ride",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 74
+  },
+  {
+    "slug": "conker-s2-e42",
+    "brandName": "Conker",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "wtf-s2-e43",
+    "brandName": "WTF",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 49
+  },
+  {
+    "slug": "funngro-s2-e43",
+    "brandName": "funngro",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 54
+  },
+  {
+    "slug": "aadvik-s2-e43",
+    "brandName": "Aadvik",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 208
+  },
+  {
+    "slug": "oyehappy-s2-e43",
+    "brandName": "oyehappy",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 150
+  },
+  {
+    "slug": "healthy-master-s2-e44",
+    "brandName": "Healthy Master",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 57
+  },
+  {
+    "slug": "kitsons-s2-e44",
+    "brandName": "Kitsons",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 86
+  },
+  {
+    "slug": "london-bubble-s2-e44",
+    "brandName": "London Bubble",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "waggy-zone-s2-e44",
+    "brandName": "Waggy Zone",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 69
+  },
+  {
+    "slug": "nutri-cook-s2-e45",
+    "brandName": "Nutri Cook",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 76
+  },
+  {
+    "slug": "subhag-s2-e45",
+    "brandName": "Subhag",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 94
+  },
+  {
+    "slug": "singh-styled-s2-e45",
+    "brandName": "Singh Styled",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 86
+  },
+  {
+    "slug": "zsports-tech-s2-e46",
+    "brandName": "ZSports Tech",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 100
+  },
+  {
+    "slug": "the-plated-project-s2-e46",
+    "brandName": "The Plated Project",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 216
+  },
+  {
+    "slug": "vsnap-u-s2-e46",
+    "brandName": "Vsnap U",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 66
+  },
+  {
+    "slug": "the-healthy-factory-s2-e46",
+    "brandName": "The Healthy Factory",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 120
+  },
+  {
+    "slug": "brevistay-s2-e47",
+    "brandName": "Brevistay",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "soul-up-s2-e47",
+    "brandName": "Soul Up",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 104
+  },
+  {
+    "slug": "the-big-book-box-chapter-one-books-s2-e47",
+    "brandName": "The Big Book Box Chapter One Books",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 106
+  },
+  {
+    "slug": "rubans-s2-e48",
+    "brandName": "Rubans",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "same-notification-s2-e48",
+    "brandName": "Same Notification",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 69
+  },
+  {
+    "slug": "bottom-line-sprays-s2-e48",
+    "brandName": "Bottom Line Sprays",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 128
+  },
+  {
+    "slug": "lil-goodness-s2-e48",
+    "brandName": "Lil Goodness",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "forever-modest-s2-e49",
+    "brandName": "Forever Modest",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 57
+  },
+  {
+    "slug": "sahayatha-s2-e49",
+    "brandName": "Sahayatha",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 114
+  },
+  {
+    "slug": "wicked-gud-s2-e49",
+    "brandName": "Wicked Gud",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 214
+  },
+  {
+    "slug": "maisha-s2-e49",
+    "brandName": "maisha",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 184
+  },
+  {
+    "slug": "nish-hair-s2-e50",
+    "brandName": "Nish Hair",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 192
+  },
+  {
+    "slug": "mybyk-s2-e50",
+    "brandName": "MYBYK",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "godesi-s2-e51",
+    "brandName": "GODESi",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 184
+  },
+  {
+    "slug": "tac-s2-e51",
+    "brandName": "TAC",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "naara-aaba-s2-e51",
+    "brandName": "Naara-Aaba",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 94
+  },
+  {
+    "slug": "stylo-bug-s2-e51",
+    "brandName": "Stylo Bug",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "zen-onco-s2-e0",
+    "brandName": "Zen Onco",
+    "status": "kept",
+    "imageSourceType": "official-img",
+    "score": 127
+  },
+  {
+    "slug": "honest-home-s3-e1",
+    "brandName": "Honest Home",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 194
+  },
+  {
+    "slug": "adil-qadri-s3-e1",
+    "brandName": "Adil Qadri",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 120
+  },
+  {
+    "slug": "conscious-chemist-s3-e1",
+    "brandName": "Conscious Chemist",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "the-cinnamon-kitchen-s3-e2",
+    "brandName": "The Cinnamon Kitchen",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 200
+  },
+  {
+    "slug": "wtf-gyms-s3-e2",
+    "brandName": "Wtf Gyms",
+    "status": "researched",
+    "imageSourceType": "sharktankseason-meta",
+    "remoteImageUrl": "https://sharktankseason.com/assets/shark-tank-india/companies/shark-tank-season-3-wft-gym.webp",
+    "score": 69,
+    "candidateCount": 1
+  },
+  {
+    "slug": "intervue-s3-e2",
+    "brandName": "Intervue",
+    "status": "kept",
+    "imageSourceType": "official-img",
+    "score": 149
+  },
+  {
+    "slug": "rod-bez-s3-e3",
+    "brandName": "Rod Bez",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "blix-s3-e3",
+    "brandName": "Blix",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 188
+  },
+  {
+    "slug": "homversity-s3-e3",
+    "brandName": "Homversity",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 1
+  },
+  {
+    "slug": "turms-s3-e4",
+    "brandName": "TURMS",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 202
+  },
+  {
+    "slug": "mintree-s3-e4",
+    "brandName": "mintree",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "80wash-s3-e4",
+    "brandName": "80Wash",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "dil-foods-s3-e5",
+    "brandName": "Dil Foods",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 86
+  },
+  {
+    "slug": "aikavach-panoplia-s3-e5",
+    "brandName": "AIKavach/Panoplia",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "bartisans-s3-e5",
+    "brandName": "Bartisans",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 132
+  },
+  {
+    "slug": "aretto-s3-e6",
+    "brandName": "Aretto",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "kalakaram-s3-e6",
+    "brandName": "Kalakaram",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 206
+  },
+  {
+    "slug": "nabhi-sutra-s3-e6",
+    "brandName": "Nabhi Sutra",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "zorko-s3-e7",
+    "brandName": "Zorko",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 90
+  },
+  {
+    "slug": "tramboo-s3-e7",
+    "brandName": "Tramboo",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 194
+  },
+  {
+    "slug": "we-hear-s3-e7",
+    "brandName": "We Hear",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "tiggle-s3-e8",
+    "brandName": "Tiggle",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 96
+  },
+  {
+    "slug": "wyldcard-s3-e8",
+    "brandName": "WYLDCard",
+    "status": "kept",
+    "imageSourceType": "official-meta",
+    "score": 63
+  },
+  {
+    "slug": "upliance-ai-s3-e8",
+    "brandName": "upliance.ai",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "pizza-galleria-s3-e9",
+    "brandName": "Pizza Galleria",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 2
+  },
+  {
+    "slug": "ai-cars-s3-e9",
+    "brandName": "Ai Cars",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "rooftop-app-s3-e9",
+    "brandName": "Rooftop App",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 52
+  },
+  {
+    "slug": "goenchi-feni-s3-e10",
+    "brandName": "Goenchi Feni",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 54
+  },
+  {
+    "slug": "arata-s3-e10",
+    "brandName": "Arata",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 92
+  },
+  {
+    "slug": "vecros-s3-e10",
+    "brandName": "Vecros",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 1
+  },
+  {
+    "slug": "gud-gum-s3-e11",
+    "brandName": "Gud Gum",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 174
+  },
+  {
+    "slug": "eva-scalp-s3-e11",
+    "brandName": "Eva Scalp",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 94
+  },
+  {
+    "slug": "elitty-s3-e11",
+    "brandName": "Elitty",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "honey-twigs-s3-e12",
+    "brandName": "Honey Twigs",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 204
+  },
+  {
+    "slug": "koparo-s3-e12",
+    "brandName": "Koparo",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 194
+  },
+  {
+    "slug": "2ballz-s3-e12",
+    "brandName": "2Ballz",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "jewel-box-s3-e13",
+    "brandName": "Jewel Box",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 100
+  },
+  {
+    "slug": "daak-room-s3-e13",
+    "brandName": "Daak Room",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 124
+  },
+  {
+    "slug": "nuvedo-s3-e13",
+    "brandName": "Nuvedo",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 96
+  },
+  {
+    "slug": "walk-s3-e14",
+    "brandName": "WALK",
+    "status": "kept",
+    "imageSourceType": "official-img",
+    "score": 129
+  },
+  {
+    "slug": "raja-rani-coaching-s3-e14",
+    "brandName": "Raja Rani Coaching",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 94
+  },
+  {
+    "slug": "decode-age-s3-e14",
+    "brandName": "Decode Age",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 86
+  },
+  {
+    "slug": "alittle-extra-s3-e15",
+    "brandName": "ALittle Extra",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 202
+  },
+  {
+    "slug": "assembly-s3-e15",
+    "brandName": "Assembly",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "nasher-miles-s3-e15",
+    "brandName": "Nasher Miles",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "alt-co-s3-e16",
+    "brandName": "Alt Co",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "without-s3-e16",
+    "brandName": "Without",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 74
+  },
+  {
+    "slug": "kibo-s3-e16",
+    "brandName": "Kibo",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "vold-s3-e17",
+    "brandName": "VOLD",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "quirksmith-s3-e17",
+    "brandName": "Quirksmith",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 172
+  },
+  {
+    "slug": "urban-space-s3-e17",
+    "brandName": "Urban Space",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 116
+  },
+  {
+    "slug": "hyper-lab-s3-e18",
+    "brandName": "Hyper Lab",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "eco-biotraps-s3-e18",
+    "brandName": "Eco Biotraps",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 210
+  },
+  {
+    "slug": "hoora-s3-e18",
+    "brandName": "Hoora",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 76
+  },
+  {
+    "slug": "yes-madam-s3-e19",
+    "brandName": "Yes Madam",
+    "status": "kept",
+    "imageSourceType": "official-img",
+    "score": 67
+  },
+  {
+    "slug": "zerodor-s3-e19",
+    "brandName": "Zerodor",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 84
+  },
+  {
+    "slug": "toffee-coffee-roasters-s3-e19",
+    "brandName": "Toffee Coffee Roasters",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 208
+  },
+  {
+    "slug": "push-sports-s3-e20",
+    "brandName": "Push Sports",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 100
+  },
+  {
+    "slug": "orbo-s3-e20",
+    "brandName": "ORBO",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "cannazo-india-s3-e20",
+    "brandName": "Cannazo India",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 76
+  },
+  {
+    "slug": "chefling-s3-e21",
+    "brandName": "Chefling",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "intense-focus-s3-e21",
+    "brandName": "Intense Focus",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 202
+  },
+  {
+    "slug": "millet-amma-s3-e21",
+    "brandName": "Millet Amma",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 192
+  },
+  {
+    "slug": "d-chica-s3-e22",
+    "brandName": "D'chica",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 104
+  },
+  {
+    "slug": "refit-s3-e22",
+    "brandName": "Refit",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 96
+  },
+  {
+    "slug": "house-of-beauty-india-s3-e22",
+    "brandName": "House Of Beauty India",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 204
+  },
+  {
+    "slug": "artinci-s3-e23",
+    "brandName": "Artinci",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 128
+  },
+  {
+    "slug": "the-rage-room-s3-e23",
+    "brandName": "The Rage Room",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "aastey-s3-e23",
+    "brandName": "Aastey",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 1
+  },
+  {
+    "slug": "matri-s3-e24",
+    "brandName": "Matri",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-img",
+    "score": 85
+  },
+  {
+    "slug": "rubbabu-s3-e24",
+    "brandName": "Rubbabu",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "gulabo-jaipur-s3-e24",
+    "brandName": "Gulabo Jaipur",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 120
+  },
+  {
+    "slug": "arista-vault-s3-e25",
+    "brandName": "Arista Vault",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 206
+  },
+  {
+    "slug": "to-hands-s3-e25",
+    "brandName": "To Hands",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 106
+  },
+  {
+    "slug": "plus-gold-s3-e25",
+    "brandName": "Plus Gold",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "aroleap-s3-e26",
+    "brandName": "Aroleap",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 90
+  },
+  {
+    "slug": "cosmix-s3-e26",
+    "brandName": "Cosmix",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 188
+  },
+  {
+    "slug": "fabriclore-s3-e26",
+    "brandName": "Fabriclore",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 80
+  },
+  {
+    "slug": "polish-me-pretty-s3-e27",
+    "brandName": "Polish Me Pretty",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 120
+  },
+  {
+    "slug": "grid-mats-s3-e27",
+    "brandName": "Grid Mats",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 94
+  },
+  {
+    "slug": "uncle-peters-pan-cakes-s3-e27",
+    "brandName": "Uncle Peters Pan Cakes",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 100
+  },
+  {
+    "slug": "creative-hatti-s3-e28",
+    "brandName": "Creative Hatti",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 76
+  },
+  {
+    "slug": "candid-men-s3-e28",
+    "brandName": "Candid Men",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 60
+  },
+  {
+    "slug": "flyrobe-s3-e28",
+    "brandName": "Flyrobe",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 70
+  },
+  {
+    "slug": "wise-life-s3-e29",
+    "brandName": "Wise Life",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 192
+  },
+  {
+    "slug": "cervicheck-s3-e29",
+    "brandName": "Cervicheck",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 86
+  },
+  {
+    "slug": "eatverse-s3-e29",
+    "brandName": "Eatverse",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "avataar-skincare-s3-e30",
+    "brandName": "Avataar Skincare",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 60
+  },
+  {
+    "slug": "chalte-firte-mangalkaryalay-s3-e30",
+    "brandName": "Chalte Firte Mangalkaryalay",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "kryzen-biotech-s3-e30",
+    "brandName": "Kryzen Biotech",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "fomo-s3-e31",
+    "brandName": "FOMO",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 40
+  },
+  {
+    "slug": "model-verse-s3-e31",
+    "brandName": "Model Verse",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 67
+  },
+  {
+    "slug": "vikrant-bikes-s3-e31",
+    "brandName": "Vikrant Bikes",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 46
+  },
+  {
+    "slug": "the-shell-hair-s3-e32",
+    "brandName": "The Shell Hair",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 124
+  },
+  {
+    "slug": "rize-s3-e32",
+    "brandName": "Rize",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 78
+  },
+  {
+    "slug": "mepack-s3-e32",
+    "brandName": "MEPACK",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 53
+  },
+  {
+    "slug": "bacca-bucci-s3-e33",
+    "brandName": "Bacca Bucci",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "vobble-s3-e33",
+    "brandName": "Vobble",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 58
+  },
+  {
+    "slug": "be-unatural-s3-e33",
+    "brandName": "Be UNatural",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 54
+  },
+  {
+    "slug": "erotissch-s3-e34",
+    "brandName": "Erotissch",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "niblerzz-s3-e34",
+    "brandName": "Niblerzz",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "sorich-s3-e34",
+    "brandName": "Sorich",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "little-box-s3-e35",
+    "brandName": "Little Box",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 184
+  },
+  {
+    "slug": "creme-castle-s3-e35",
+    "brandName": "Creme Castle",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 188
+  },
+  {
+    "slug": "namakwali-s3-e35",
+    "brandName": "Namakwali",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 206
+  },
+  {
+    "slug": "karibo-cosmetics-s3-e36",
+    "brandName": "Karibo Cosmetics",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 69
+  },
+  {
+    "slug": "deeva-s3-e36",
+    "brandName": "Deeva",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 47
+  },
+  {
+    "slug": "design-template-s3-e36",
+    "brandName": "Design Template",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 67
+  },
+  {
+    "slug": "sama-s3-e37",
+    "brandName": "Sama",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 54
+  },
+  {
+    "slug": "golden-feathers-s3-e37",
+    "brandName": "Golden Feathers",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "myracle-io-s3-e37",
+    "brandName": "Myracle.io",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 70
+  },
+  {
+    "slug": "cup-ji-s3-e38",
+    "brandName": "Cup-ji",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 184
+  },
+  {
+    "slug": "atoddler-thing-s3-e38",
+    "brandName": "AToddler Thing",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 100
+  },
+  {
+    "slug": "flexify-me-s3-e38",
+    "brandName": "Flexify Me",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "dharaksha-s3-e39",
+    "brandName": "Dharaksha",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 74
+  },
+  {
+    "slug": "i-dream-career-s3-e39",
+    "brandName": "i Dream Career",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "rock-paper-rum-s3-e39",
+    "brandName": "Rock Paper Rum",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 74
+  },
+  {
+    "slug": "fit-and-flex-s3-e40",
+    "brandName": "Fit&Flex",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "sukham-s3-e40",
+    "brandName": "Sukham",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "smotect-s3-e40",
+    "brandName": "Smotect",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 86
+  },
+  {
+    "slug": "katidhan-s3-e41",
+    "brandName": "Katidhan",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "nemaai-s3-e41",
+    "brandName": "NEMAAI",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "maple-pods-s3-e41",
+    "brandName": "Maple Pods",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 104
+  },
+  {
+    "slug": "spec-ops-s3-e42",
+    "brandName": "Spec Ops",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 84
+  },
+  {
+    "slug": "kaabil-kids-s3-e42",
+    "brandName": "Kaabil Kids",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 84
+  },
+  {
+    "slug": "odd-giraffe-s3-e42",
+    "brandName": "Odd Giraffe",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 206
+  },
+  {
+    "slug": "nemocare-s3-e43",
+    "brandName": "Nemocare",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 66
+  },
+  {
+    "slug": "why-so-blue-s3-e43",
+    "brandName": "Why So Blue",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "coratia-technologies-s3-e43",
+    "brandName": "Coratia Technologies",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 74
+  },
+  {
+    "slug": "coolant-s3-e44",
+    "brandName": "Coolant",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 60
+  },
+  {
+    "slug": "xmachines-s3-e44",
+    "brandName": "Xmachines",
+    "status": "brand-visual-placeholder",
+    "reason": "HTTP 403 text/html",
+    "candidateCount": 16
+  },
+  {
+    "slug": "luvottica-s3-e44",
+    "brandName": "Luvottica",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 96
+  },
+  {
+    "slug": "farm-didi-s3-e45",
+    "brandName": "Farm Didi",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 116
+  },
+  {
+    "slug": "popcorn-s3-e45",
+    "brandName": "Popcorn",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 192
+  },
+  {
+    "slug": "prorata-s3-e45",
+    "brandName": "Prorata",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 60
+  },
+  {
+    "slug": "indigifts-s3-e46",
+    "brandName": "Indigifts",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "alien-versions-s3-e46",
+    "brandName": "Alien Versions",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "rocca-s3-e46",
+    "brandName": "Rocca",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 184
+  },
+  {
+    "slug": "kiko-live-s3-e47",
+    "brandName": "Kiko Live",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 74
+  },
+  {
+    "slug": "melooha-s3-e47",
+    "brandName": "Melooha",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 64
+  },
+  {
+    "slug": "futrstudios-s3-e47",
+    "brandName": "FUTRStudios",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "allter-s3-e48",
+    "brandName": "Allter",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 204
+  },
+  {
+    "slug": "first-bud-organics-s3-e48",
+    "brandName": "First Bud Organics",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 188
+  },
+  {
+    "slug": "shararat-s3-e48",
+    "brandName": "Shararat",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 172
+  },
+  {
+    "slug": "competishun-s3-e49",
+    "brandName": "Competishun",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 74
+  },
+  {
+    "slug": "bombay-closet-cleanse-s3-e49",
+    "brandName": "Bombay Closet Cleanse",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 208
+  },
+  {
+    "slug": "kiosk-kaffee-s3-e49",
+    "brandName": "Kiosk Kaffee",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 96
+  },
+  {
+    "slug": "neon-attack-s3-e50",
+    "brandName": "Neon Attack",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 130
+  },
+  {
+    "slug": "ptal-s3-e50",
+    "brandName": "PTal",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 172
+  },
+  {
+    "slug": "road-pilot-s3-e50",
+    "brandName": "Road Pilot",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "smart-mop-s3-e51",
+    "brandName": "Smart Mop",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 120
+  },
+  {
+    "slug": "lea-s3-e51",
+    "brandName": "Lea",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 186
+  },
+  {
+    "slug": "krishna-rama-s3-e51",
+    "brandName": "$Krishna Rama",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "rentit4me-s3-e51",
+    "brandName": "Rentit4me",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 116
+  },
+  {
+    "slug": "cool-the-globe-s3-e52",
+    "brandName": "Cool The Globe",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "canvaloop-s3-e52",
+    "brandName": "Canvaloop",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 84
+  },
+  {
+    "slug": "digital-paani-s3-e52",
+    "brandName": "Digital Paani",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 90
+  },
+  {
+    "slug": "faebeauty-s4-e1",
+    "brandName": "FAEBeauty",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 108
+  },
+  {
+    "slug": "confect-s4-e1",
+    "brandName": "CONFECT",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 94
+  },
+  {
+    "slug": "indulge-s4-e1",
+    "brandName": "Indulge",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "blfabric-s4-e2",
+    "brandName": "BLFabric",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 122
+  },
+  {
+    "slug": "culture-circle-s4-e2",
+    "brandName": "Culture Circle",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 64
+  },
+  {
+    "slug": "nexera-health-s4-e2",
+    "brandName": "Nexera Health",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 72
+  },
+  {
+    "slug": "nooe-s4-e3",
+    "brandName": "NOOE",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 184
+  },
+  {
+    "slug": "go-zero-s4-e3",
+    "brandName": "Go Zero",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 112
+  },
+  {
+    "slug": "curve-electric-s4-e3",
+    "brandName": "Curve Electric",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 80
+  },
+  {
+    "slug": "gudworld-s4-e4",
+    "brandName": "Gudworld",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 194
+  },
+  {
+    "slug": "airth-s4-e4",
+    "brandName": "airth",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 172
+  },
+  {
+    "slug": "one-dios-s4-e4",
+    "brandName": "One Dios",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 86
+  },
+  {
+    "slug": "inner-gize-s4-e5",
+    "brandName": "Inner Gize",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "personal-touch-skincare-s4-e5",
+    "brandName": "Personal Touch Skincare",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 150
+  },
+  {
+    "slug": "kiwikisan-window-s4-e5",
+    "brandName": "KIWIKisan Window",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 188
+  },
+  {
+    "slug": "tripole-gear-s4-e6",
+    "brandName": "Tripole Gear",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 184
+  },
+  {
+    "slug": "neosapien-s4-e6",
+    "brandName": "Neosapien",
+    "status": "brand-visual-placeholder",
+    "reason": "HTTP 404 image/png",
+    "candidateCount": 2
+  },
+  {
+    "slug": "miss-cheesecake-s4-e6",
+    "brandName": "Miss Cheesecake",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 64
+  },
+  {
+    "slug": "speed-kitchen-s4-e7",
+    "brandName": "Speed Kitchen",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 36
+  },
+  {
+    "slug": "mudgar-club-s4-e7",
+    "brandName": "Mudgar Club",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 122
+  },
+  {
+    "slug": "imagi-make-s4-e7",
+    "brandName": "Imagi Make",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 204
+  },
+  {
+    "slug": "beast-life-s4-e8",
+    "brandName": "Beast Life",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "go-devil-s4-e8",
+    "brandName": "Go Devil",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 172
+  },
+  {
+    "slug": "havintha-s4-e8",
+    "brandName": "Havintha",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-img",
+    "score": 79
+  },
+  {
+    "slug": "nurturing-green-s4-e9",
+    "brandName": "Nurturing Green",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 192
+  },
+  {
+    "slug": "kyari-s4-e9",
+    "brandName": "kyari",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "project-clay-s4-e10",
+    "brandName": "Project Clay",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 70
+  },
+  {
+    "slug": "deni-bikes-s4-e10",
+    "brandName": "Deni Bikes",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "pretty-little-shop-s4-e10",
+    "brandName": "Pretty Little Shop",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 116
+  },
+  {
+    "slug": "aquapeya-s4-e11",
+    "brandName": "Aquapeya",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 88
+  },
+  {
+    "slug": "jarsh-s4-e11",
+    "brandName": "Jarsh",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 86
+  },
+  {
+    "slug": "dacby-s4-e11",
+    "brandName": "DACBY",
+    "status": "kept",
+    "imageSourceType": "jsonld",
+    "score": 80
+  },
+  {
+    "slug": "shyle-s4-e12",
+    "brandName": "Shyle",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 94
+  },
+  {
+    "slug": "savani-heritage-s4-e12",
+    "brandName": "Savani Heritage",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "sneakinn-s4-e12",
+    "brandName": "SNEAKINN",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "fupro-s4-e13",
+    "brandName": "fupro",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 76
+  },
+  {
+    "slug": "kanvas-s4-e13",
+    "brandName": "Kanvas",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 188
+  },
+  {
+    "slug": "ezo-s4-e13",
+    "brandName": "ezo",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 100
+  },
+  {
+    "slug": "seven-s4-e14",
+    "brandName": "Seven",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 72
+  },
+  {
+    "slug": "the-future-animations-s4-e14",
+    "brandName": "The Future Animations",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 96
+  },
+  {
+    "slug": "aignosis-s4-e14",
+    "brandName": "Aignosis",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 1
+  },
+  {
+    "slug": "rosha-s4-e15",
+    "brandName": "Rosha",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "make-my-payment-s4-e15",
+    "brandName": "Make My Payment",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 1
+  },
+  {
+    "slug": "patch-up-s4-e15",
+    "brandName": "Patch Up",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 202
+  },
+  {
+    "slug": "tikitoro-s4-e16",
+    "brandName": "tikitoro",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 210
+  },
+  {
+    "slug": "ashva-s4-e16",
+    "brandName": "Ashva",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "aseem-shakti-s4-e16",
+    "brandName": "Aseem Shakti",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 150
+  },
+  {
+    "slug": "rbdmachine-tools-s4-e17",
+    "brandName": "RBDMachine Tools",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 114
+  },
+  {
+    "slug": "midas-paint-s4-e17",
+    "brandName": "Midas Paint",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "goodland-pickleball-s4-e17",
+    "brandName": "Goodland Pickleball",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 130
+  },
+  {
+    "slug": "the-naturik-co-s4-e18",
+    "brandName": "The Naturik Co",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 184
+  },
+  {
+    "slug": "metashot-s4-e18",
+    "brandName": "Metashot",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 212
+  },
+  {
+    "slug": "gabru-di-chaap-s4-e18",
+    "brandName": "Gabru Di Chaap",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 90
+  },
+  {
+    "slug": "yaan-man-s4-e19",
+    "brandName": "Yaan Man",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 86
+  },
+  {
+    "slug": "sonic-lamb-s4-e19",
+    "brandName": "Sonic Lamb",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 126
+  },
+  {
+    "slug": "woolah-s4-e19",
+    "brandName": "Woolah",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 184
+  },
+  {
+    "slug": "em5-s4-e20",
+    "brandName": "EM5",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 94
+  },
+  {
+    "slug": "woman-like-u-s4-e20",
+    "brandName": "Woman Like U",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 110
+  },
+  {
+    "slug": "book-leaf-publishing-s4-e20",
+    "brandName": "Book Leaf Publishing",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 94
+  },
+  {
+    "slug": "str8bat-s4-e21",
+    "brandName": "Str8bat",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 110
+  },
+  {
+    "slug": "ruby-s-organics-s4-e21",
+    "brandName": "Ruby's Organics",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 202
+  },
+  {
+    "slug": "the-good-doll-s4-e21",
+    "brandName": "The Good Doll",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "schickwheel-s4-e22",
+    "brandName": "Schickwheel",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 86
+  },
+  {
+    "slug": "clap-store-toys-s4-e22",
+    "brandName": "Clap Store Toys",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 222
+  },
+  {
+    "slug": "raheja-solar-food-processing-s4-e22",
+    "brandName": "Raheja Solar Food Processing",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 96
+  },
+  {
+    "slug": "wanderlooms-s4-e23",
+    "brandName": "Wanderlooms",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 100
+  },
+  {
+    "slug": "ugees-s4-e23",
+    "brandName": "Ugees",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 126
+  },
+  {
+    "slug": "alt-f-coworking-s4-e23",
+    "brandName": "Alt.f Coworking",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "burger-bae-s4-e24",
+    "brandName": "Burger Bae",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 92
+  },
+  {
+    "slug": "boba-bhai-s4-e24",
+    "brandName": "Boba Bhai",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 74
+  },
+  {
+    "slug": "hexafun-s4-e24",
+    "brandName": "Hexafun",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 194
+  },
+  {
+    "slug": "repeat-gud-s4-e25",
+    "brandName": "Repeat Gud",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 194
+  },
+  {
+    "slug": "skate-supply-india-s4-e25",
+    "brandName": "Skate Supply India",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 126
+  },
+  {
+    "slug": "utopian-drinks-s4-e25",
+    "brandName": "Utopian Drinks",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 104
+  },
+  {
+    "slug": "gofig-s4-e26",
+    "brandName": "GOFIG",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 112
+  },
+  {
+    "slug": "joyspoon-s4-e26",
+    "brandName": "Joyspoon",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 206
+  },
+  {
+    "slug": "bambinos-s4-e26",
+    "brandName": "bambinos",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 60
+  },
+  {
+    "slug": "fundoo-labs-s4-e27",
+    "brandName": "Fundoo Labs",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "gaon-s4-e27",
+    "brandName": "Gaon",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "eri-weave-s4-e27",
+    "brandName": "Eri Weave",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 86
+  },
+  {
+    "slug": "paleoo-bakes-s4-e28",
+    "brandName": "Paleoo Bakes",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 194
+  },
+  {
+    "slug": "neura-sim-s4-e28",
+    "brandName": "Neura Sim",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "offmint-s4-e28",
+    "brandName": "Offmint",
+    "status": "researched",
+    "imageSourceType": "sharktankseason-meta",
+    "remoteImageUrl": "https://cdn.shopify.com/s/files/1/0601/7574/5117/files/DSC_0594_48c94611-ef77-47f0-905d-5b4ae221b6f4.jpg?v=1731403736",
+    "score": 63,
+    "candidateCount": 1
+  },
+  {
+    "slug": "chokhat-s4-e29",
+    "brandName": "Chokhat",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 100
+  },
+  {
+    "slug": "zenma-coffee-s4-e29",
+    "brandName": "Zenma Coffee",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "the-ele-fant-s4-e29",
+    "brandName": "The Ele Fant",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 66
+  },
+  {
+    "slug": "better-nutrition-s4-e30",
+    "brandName": "Better Nutrition",
+    "status": "researched",
+    "imageSourceType": "sharktankseason-meta",
+    "remoteImageUrl": "https://cdn.shopify.com/s/files/1/0713/7525/7828/files/betternutrition_daliyaatta1kg_Producttiles-07_37476a9e-bdec-490b-9597-46bb7a06f579.webp?v=1738831345",
+    "score": 89,
+    "candidateCount": 1
+  },
+  {
+    "slug": "pinq-polka-s4-e30",
+    "brandName": "Pinq Polka",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 100
+  },
+  {
+    "slug": "vibrasense-s4-e30",
+    "brandName": "Vibrasense",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 76
+  },
+  {
+    "slug": "near-book-s4-e31",
+    "brandName": "Near Book",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "memotag-s4-e31",
+    "brandName": "Memotag",
+    "status": "kept",
+    "imageSourceType": "official-img",
+    "score": 67
+  },
+  {
+    "slug": "klimate-s4-e31",
+    "brandName": "Klimate",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "health-fab-s4-e32",
+    "brandName": "Health Fab",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 100
+  },
+  {
+    "slug": "pie-matrix-s4-e32",
+    "brandName": "Pie Matrix",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 182
+  },
+  {
+    "slug": "sudathi-s4-e32",
+    "brandName": "Sudathi",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "moderate-s4-e33",
+    "brandName": "Moderate",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 188
+  },
+  {
+    "slug": "hire-for-care-s4-e33",
+    "brandName": "Hire For Care",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 82
+  },
+  {
+    "slug": "dream-smile-s4-e33",
+    "brandName": "Dream Smile",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 118
+  },
+  {
+    "slug": "madmix-s4-e34",
+    "brandName": "Madmix",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 220
+  },
+  {
+    "slug": "palmonas-s4-e34",
+    "brandName": "Palmonas",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 100
+  },
+  {
+    "slug": "mkpower-and-mobility-s4-e34",
+    "brandName": "MKPower And Mobility",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 84
+  },
+  {
+    "slug": "nidhi-s-grandmaa-secret-s4-e35",
+    "brandName": "Nidhi's Grandmaa Secret",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 192
+  },
+  {
+    "slug": "solnce-s4-e35",
+    "brandName": "Solnce",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 64
+  },
+  {
+    "slug": "born-good-s4-e35",
+    "brandName": "Born Good",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 126
+  },
+  {
+    "slug": "dorabi-and-amili-s4-e36",
+    "brandName": "Dorabi And Amili",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "zebra-learn-s4-e36",
+    "brandName": "Zebra Learn",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 64
+  },
+  {
+    "slug": "exclusive-lane-s4-e36",
+    "brandName": "Exclusive Lane",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 202
+  },
+  {
+    "slug": "medial-s4-e37",
+    "brandName": "Medial",
+    "status": "researched",
+    "imageSourceType": "sharktankseason-meta",
+    "remoteImageUrl": "https://sharktankseason.com/assets/shark-tank-india/companies/medial.png",
+    "score": 47,
+    "candidateCount": 1
+  },
+  {
+    "slug": "panchal-dairy-s4-e37",
+    "brandName": "Panchal Dairy",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 84
+  },
+  {
+    "slug": "music-pandit-s4-e37",
+    "brandName": "Music Pandit",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 104
+  },
+  {
+    "slug": "cograd-s4-e38",
+    "brandName": "Cograd",
+    "status": "researched",
+    "imageSourceType": "sharktankseason-meta",
+    "remoteImageUrl": "https://sharktankseason.com/assets/shark-tank-india/companies/cograd.png",
+    "score": 47,
+    "candidateCount": 2
+  },
+  {
+    "slug": "eat-better-co-s4-e38",
+    "brandName": "Eat Better Co",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 214
+  },
+  {
+    "slug": "earthful-s4-e38",
+    "brandName": "Earthful",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 172
+  },
+  {
+    "slug": "trajectory-s4-e39",
+    "brandName": "Trajectory",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 104
+  },
+  {
+    "slug": "kavi-the-poetry-art-project-s4-e39",
+    "brandName": "Kavi The Poetry-Art Project",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 192
+  },
+  {
+    "slug": "f2df-s4-e39",
+    "brandName": "F2DF",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 74
+  },
+  {
+    "slug": "sugar-strings-ai-s4-e40",
+    "brandName": "Sugar Strings.ai",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 64
+  },
+  {
+    "slug": "moms-home-s4-e40",
+    "brandName": "Moms Home",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 110
+  },
+  {
+    "slug": "catwalk-s4-e40",
+    "brandName": "Catwalk",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "beautywise-s4-e41",
+    "brandName": "Beautywise",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 212
+  },
+  {
+    "slug": "ivory-s4-e41",
+    "brandName": "Ivory",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 74
+  },
+  {
+    "slug": "the-house-party-by-savar-s4-e41",
+    "brandName": "The House Party By Savar",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 80
+  },
+  {
+    "slug": "glow-glossary-s4-e42",
+    "brandName": "Glow Glossary",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 208
+  },
+  {
+    "slug": "singh-dental-care-s4-e42",
+    "brandName": "Singh Dental Care",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 110
+  },
+  {
+    "slug": "tribal-veda-s4-e42",
+    "brandName": "Tribal Veda",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 208
+  },
+  {
+    "slug": "anuvad-s4-e43",
+    "brandName": "Anuvad",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 98
+  },
+  {
+    "slug": "fitelo-s4-e43",
+    "brandName": "Fitelo",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 74
+  },
+  {
+    "slug": "nanighar-s4-e43",
+    "brandName": "Nanighar",
+    "status": "kept",
+    "imageSourceType": "sharktankseason-meta",
+    "score": 59
+  },
+  {
+    "slug": "good-monk-s4-e44",
+    "brandName": "Good Monk",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 110
+  },
+  {
+    "slug": "artbuzz-s4-e44",
+    "brandName": "Artbuzz",
+    "status": "kept",
+    "imageSourceType": "official-meta",
+    "score": 69
+  },
+  {
+    "slug": "tulua-s4-e44",
+    "brandName": "Tulua",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "taffykids-s4-e45",
+    "brandName": "Taffykids",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 172
+  },
+  {
+    "slug": "whale-wearables-s4-e45",
+    "brandName": "Whale Wearables",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 108
+  },
+  {
+    "slug": "zingavita-s4-e45",
+    "brandName": "Zingavita",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 110
+  },
+  {
+    "slug": "dhaaga-life-s4-e45",
+    "brandName": "Dhaaga Life",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 188
+  },
+  {
+    "slug": "tileskraft-s4-e46",
+    "brandName": "Tileskraft",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 90
+  },
+  {
+    "slug": "krishnsakhi-s4-e46",
+    "brandName": "Krishnsakhi",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 192
+  },
+  {
+    "slug": "bore-charger-s4-e46",
+    "brandName": "Bore Charger",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 120
+  },
+  {
+    "slug": "super-bolter-s4-e47",
+    "brandName": "Super Bolter",
+    "status": "brand-visual-placeholder",
+    "reason": "HTTP 403 application/xml",
+    "candidateCount": 1
+  },
+  {
+    "slug": "hive-school-s4-e47",
+    "brandName": "Hive School",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 74
+  },
+  {
+    "slug": "tintbox-s4-e47",
+    "brandName": "Tintbox",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 230
+  },
+  {
+    "slug": "easy-rugs-s4-e48",
+    "brandName": "Easy Rugs",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 192
+  },
+  {
+    "slug": "styles-try-s4-e48",
+    "brandName": "Styles Try",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 102
+  },
+  {
+    "slug": "quitci-s4-e48",
+    "brandName": "Quitci",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 156
+  },
+  {
+    "slug": "fit-feast-s4-e49",
+    "brandName": "Fit Feast",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 100
+  },
+  {
+    "slug": "the-bear-house-s4-e49",
+    "brandName": "The Bear House",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 92
+  },
+  {
+    "slug": "urban-animal-s4-e49",
+    "brandName": "Urban Animal",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 90
+  },
+  {
+    "slug": "nooky-s4-e50",
+    "brandName": "Nooky",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 184
+  },
+  {
+    "slug": "subculture-s4-e50",
+    "brandName": "Subculture",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 110
+  },
+  {
+    "slug": "woodsmen-s4-e50",
+    "brandName": "Woodsmen",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "bhavisya-plast-s4-e51",
+    "brandName": "Bhavisya Plast",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "ecoil-s4-e51",
+    "brandName": "Ecoil",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "rescript-s4-e51",
+    "brandName": "Rescript",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 162
+  },
+  {
+    "slug": "tickle-your-art-s4-e52",
+    "brandName": "Tickle Your Art",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "symbionic-s4-e52",
+    "brandName": "Symbionic",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 74
+  },
+  {
+    "slug": "xlcinema-s4-e52",
+    "brandName": "XLCinema",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 64
+  },
+  {
+    "slug": "the-croffle-guys-s5-e1",
+    "brandName": "The Croffle Guys",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "lewisia-wellness-s5-e1",
+    "brandName": "Lewisia Wellness",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 106
+  },
+  {
+    "slug": "guugly-wuugly-s5-e1",
+    "brandName": "Guugly Wuugly",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 114
+  },
+  {
+    "slug": "emo-mee-s5-e2",
+    "brandName": "EMo Mee",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 60
+  },
+  {
+    "slug": "capture-atrip-s5-e2",
+    "brandName": "Capture ATrip",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 94
+  },
+  {
+    "slug": "loopie-s5-e2",
+    "brandName": "Loopie",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 178
+  },
+  {
+    "slug": "save-sage-s5-e3",
+    "brandName": "Save Sage",
+    "status": "kept",
+    "imageSourceType": "official-img",
+    "score": 111
+  },
+  {
+    "slug": "kalam-labs-s5-e3",
+    "brandName": "Kalam Labs",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "panteazy-s5-e3",
+    "brandName": "Panteazy",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 104
+  },
+  {
+    "slug": "goat-life-s5-e4",
+    "brandName": "Goat Life",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 208
+  },
+  {
+    "slug": "planyt-s5-e4",
+    "brandName": "Planyt",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "avishkaar-s5-e4",
+    "brandName": "Avishkaar",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 60
+  },
+  {
+    "slug": "emori-s5-e5",
+    "brandName": "Emori",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 204
+  },
+  {
+    "slug": "true-diamond-s5-e5",
+    "brandName": "True Diamond",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 198
+  },
+  {
+    "slug": "smylo-s5-e6",
+    "brandName": "Smylo",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 190
+  },
+  {
+    "slug": "nootie-s5-e6",
+    "brandName": "Nootie",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 122
+  },
+  {
+    "slug": "pistabarfi-s5-e7",
+    "brandName": "Pistabarfi",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 188
+  },
+  {
+    "slug": "corel-lifecare-s5-e7",
+    "brandName": "Corel Lifecare",
+    "status": "kept",
+    "imageSourceType": "jsonld-product",
+    "score": 98
+  },
+  {
+    "slug": "vryse-s5-e7",
+    "brandName": "vryse",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 54
+  },
+  {
+    "slug": "my-pb-s5-e8",
+    "brandName": "My PB",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 50
+  },
+  {
+    "slug": "x-step-s5-e8",
+    "brandName": "x STEP",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "truth-and-hair-s5-e8",
+    "brandName": "Truth And Hair",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 236
+  },
+  {
+    "slug": "meta-fashion-s5-e9",
+    "brandName": "Meta Fashion",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "japam-s5-e9",
+    "brandName": "Japam",
+    "status": "kept",
+    "imageSourceType": "official-product",
+    "score": 172
+  },
+  {
+    "slug": "zen-barefoot-s5-e9",
+    "brandName": "Zen Barefoot",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 126
+  },
+  {
+    "slug": "ridev-s5-e10",
+    "brandName": "RIDEV",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 70
+  },
+  {
+    "slug": "stroom-s5-e10",
+    "brandName": "Stroom",
+    "status": "kept",
+    "imageSourceType": "img",
+    "score": 110
+  },
+  {
+    "slug": "tbfo-s5-e10",
+    "brandName": "TBFO",
+    "status": "kept",
+    "imageSourceType": "meta",
+    "score": 80
+  },
+  {
+    "slug": "neurapexai-s5-e11",
+    "brandName": "Neurapexai",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "wrestlefanent-s5-e11",
+    "brandName": "Wrestlefanent",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "ayuvya-and-imfresh-s5-e11",
+    "brandName": "Ayuvya and imfresh",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "every-morning-cartel-s5-e12",
+    "brandName": "Every morning cartel",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "cinefai-studios-s5-e12",
+    "brandName": "Cinefai studios",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "sampark-s5-e12",
+    "brandName": "Sampark",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "sovrenn-s5-e13",
+    "brandName": "Sovrenn",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "multibagg-ai-s5-e13",
+    "brandName": "Multibagg.ai",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "uprear-build-s5-e14",
+    "brandName": "Uprear Build",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "paper-pro-s5-e14",
+    "brandName": "Paper Pro",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "cosmo-health-s5-e14",
+    "brandName": "Cosmo health",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "galli-labs-s5-e15",
+    "brandName": "Galli labs",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "twin-s5-e15",
+    "brandName": "Twin",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "rcx-light-s5-e15",
+    "brandName": "RCX light",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "awsum-s5-e16",
+    "brandName": "Awsum",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "phitku-s5-e16",
+    "brandName": "Phitku",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "9dxr-labs-s5-e16",
+    "brandName": "9DXR labs",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "pureflow-s5-e17",
+    "brandName": "Pureflow",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "get-snappy-s5-e17",
+    "brandName": "Get snappy",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "awayddings-s5-e17",
+    "brandName": "Awayddings",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "urbanwipe-s5-e18",
+    "brandName": "Urbanwipe",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "antinorm-s5-e18",
+    "brandName": "Antinorm",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "sepoy-and-co-s5-e18",
+    "brandName": "Sepoy & co",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "bonkers-corner-s5-e19",
+    "brandName": "Bonkers corner",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "bubble-me-s5-e19",
+    "brandName": "Bubble me",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "out-live-s5-e19",
+    "brandName": "Out live",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "metadrive-s5-e20",
+    "brandName": "Metadrive",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "sparsh-brush-s5-e20",
+    "brandName": "Sparsh brush",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "shesha-ayurveda-s5-e20",
+    "brandName": "Shesha Ayurveda",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "cookie-cartel-s5-e21",
+    "brandName": "Cookie cartel",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "avia-litewings-s5-e21",
+    "brandName": "Avia litewings",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "aabo-ring-s5-e21",
+    "brandName": "Aabo ring",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "krvvy-s5-e22",
+    "brandName": "Krvvy",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "invogue-s5-e22",
+    "brandName": "Invogue",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "taasha-craft-s5-e23",
+    "brandName": "Taasha craft",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "mishmash-naturals-s5-e23",
+    "brandName": "Mishmash naturals",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "indian-school-of-calisthenics-s5-e23",
+    "brandName": "Indian school of calisthenics",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "wholeleaf-s5-e24",
+    "brandName": "Wholeleaf",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "chewie-by-mankomb-s5-e24",
+    "brandName": "Chewie by Mankomb",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  },
+  {
+    "slug": "madrasi-kaapi-house-s5-e24",
+    "brandName": "Madrasi kaapi house",
+    "status": "brand-visual-placeholder",
+    "reason": "no credible public image candidate",
+    "candidateCount": 0
+  }
+]

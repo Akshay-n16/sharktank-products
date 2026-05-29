@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#052835"/>
+      <stop offset=".58" stop-color="#09131d"/>
+      <stop offset="1" stop-color="#122714"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <path d="M72 120h656M72 380h656" stroke="#45e7ff" stroke-width="1" opacity=".22"/>
+  <text x="400" y="78" font-family="Arial, sans-serif" font-size="24" font-weight="800" text-anchor="middle" fill="#45e7ff">Medical/Health</text>
+  <rect x="288" y="128" width="224" height="224" rx="48" fill="#f7d77b"/><rect x="378" y="170" width="44" height="140" rx="12" fill="#08202a"/><rect x="330" y="218" width="140" height="44" rx="12" fill="#08202a"/><path d="M260 382c64-34 202-34 280 0" stroke="#45e7ff" stroke-width="15" fill="none" opacity=".75"/>
+  <circle cx="400" cy="250" r="62" fill="#07131b" opacity=".82"/>
+  <text x="400" y="266" font-family="Arial, sans-serif" font-size="42" font-weight="900" text-anchor="middle" fill="#f4fbff">AS</text>
+  <text x="400" y="442" font-family="Arial, sans-serif" font-size="34" font-weight="900" text-anchor="middle" fill="#f4fbff">Ayu Synk</text>
+</svg>

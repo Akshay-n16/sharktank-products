@@ -1,0 +1,4185 @@
+{
+  "sitemapUrls": 280,
+  "scraped": 279,
+  "products": [
+    {
+      "slug": "blue-pine-foods-s1-e1",
+      "brandName": "Blue Pine Foods",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/shark-tank-india-episode-1-bluepine-foods/"
+    },
+    {
+      "slug": "booz-scooters-s1-e1",
+      "brandName": "Booz Scooters",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/booz-scooters-an-electric-scooter-rental-service-designed-for-private-and-gated-spaces/"
+    },
+    {
+      "slug": "heart-up-my-sleeves-s1-e1",
+      "brandName": "Heart Up My Sleeves",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/heart-up-my-sleeves-a-fashion-brand-offering-detachable-and-stylish-sleeves-to-elevate-outfits/"
+    },
+    {
+      "slug": "tagz-foods-s1-e2",
+      "brandName": "Tagz Foods",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/tagz-foods-a-premium-snack-brand-offers-popped-potato-chips/"
+    },
+    {
+      "slug": "head-and-heart-s1-e2",
+      "brandName": "Head And Heart",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/head-and-heart-innovative-mid-brain-optimization-institute-pvt-ltd/"
+    },
+    {
+      "slug": "agritourism-s1-e2",
+      "brandName": "Agritourism",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "q-zense-labs-s1-e3",
+      "brandName": "q Zense Labs",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/qzense-labs-food-freshness-detection-technology/"
+    },
+    {
+      "slug": "peeschute-s1-e3",
+      "brandName": "Peeschute",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/peeschute-disposable-urine-bags-for-hygiene-and-convenience/"
+    },
+    {
+      "slug": "nocd-s1-e3",
+      "brandName": "NOCD",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/nocd-health-focused-energy-drink/"
+    },
+    {
+      "slug": "cos-iq-s1-e4",
+      "brandName": "Cos IQ",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "jha-ji-achaar-s1-e4",
+      "brandName": "Jha Ji Achaar",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "bummer-s1-e4",
+      "brandName": "Bummer",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/bummer-redefining-innerwear-with-eco-friendly-comfort-and-style/"
+    },
+    {
+      "slug": "revamp-moto-s1-e5",
+      "brandName": "Revamp Moto",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/revamp-moto-revolutionizing-electric-mobility-with-modular-evs/"
+    },
+    {
+      "slug": "hungry-head-s1-e5",
+      "brandName": "Hungry Head",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "shrawani-engineers-s1-e5",
+      "brandName": "Shrawani Engineers",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/shrawani-engineers-belly-button-shaper/"
+    },
+    {
+      "slug": "skippi-ice-pops-s1-e6",
+      "brandName": "Skippi Ice Pops",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "menstrupedia-s1-e6",
+      "brandName": "Menstrupedia",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "hecoll-s1-e6",
+      "brandName": "Hecoll",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/hecoll-anti-pollution-fabric-technology/"
+    },
+    {
+      "slug": "raising-superstars-s1-e7",
+      "brandName": "Raising Superstars",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "torch-it-s1-e7",
+      "brandName": "Torch-it",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kavach-s1-e7",
+      "brandName": "Kavach",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "la-kheer-deli-s1-e7",
+      "brandName": "La Kheer Deli",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "beyond-snack-s1-e8",
+      "brandName": "Beyond Snack",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/beyond-snack-kerala-banana-chips-revolution/"
+    },
+    {
+      "slug": "vivalyf-innovations-s1-e8",
+      "brandName": "Vivalyf Innovations",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/vivalyf-innovations-smart-glucometer-changing-diabetes-management/"
+    },
+    {
+      "slug": "motion-breeze-s1-e8",
+      "brandName": "Motion Breeze",
+      "status": "enriched",
+      "founders": 4,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/motion-breeze-affordable-electric-vehicles/"
+    },
+    {
+      "slug": "altor-s1-e9",
+      "brandName": "Altor",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "ariro-s1-e9",
+      "brandName": "Ariro",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kabira-handmad-s1-e9",
+      "brandName": "Kabira Handmad",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/kabira-handmade-premium-handcrafted-oils-spices/"
+    },
+    {
+      "slug": "nuutjob-s1-e10",
+      "brandName": "Nuutjob",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/nuutjob-male-intimate-hygine-productdeo/"
+    },
+    {
+      "slug": "meatyour-s1-e10",
+      "brandName": "Meatyour",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/meatyour-premium-egg-brand/"
+    },
+    {
+      "slug": "event-beep-s1-e10",
+      "brandName": "Event Beep",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/eventbeep-next-gen-students-community-application/"
+    },
+    {
+      "slug": "gopal-s56-s1-e11",
+      "brandName": "Gopal's56",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/gopals-56-sugar-free-ice-cream-brand/"
+    },
+    {
+      "slug": "arrcoatsurface-textures-s1-e11",
+      "brandName": "ARRCOATSurface Textures",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/arrcoat-surface-textures-luxury-wall-solutions/"
+    },
+    {
+      "slug": "farda-s1-e11",
+      "brandName": "Farda",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/farda-customized-streetwear/"
+    },
+    {
+      "slug": "auli-s1-e12",
+      "brandName": "Auli",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "swee-desi-s1-e12",
+      "brandName": "Swee Desi",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/sweedesi-indian-sweets-delivery/"
+    },
+    {
+      "slug": "loka-s1-e12",
+      "brandName": "LOKA",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/loka-metaverse-social-gaming-app/"
+    },
+    {
+      "slug": "annie-s1-e13",
+      "brandName": "Annie",
+      "status": "enriched",
+      "founders": 4,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/thinkerbell-labs-braille-literacy-device/"
+    },
+    {
+      "slug": "carragreen-s1-e13",
+      "brandName": "Carragreen",
+      "status": "enriched",
+      "founders": 2,
+      "features": 1,
+      "sourceUrl": "https://sharktank-india.com/carragreen-food-packaging-box/"
+    },
+    {
+      "slug": "the-yarn-bazaar-s1-e13",
+      "brandName": "The Yarn Bazaar",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/the-yarn-bazaar-yarn-trading-app/"
+    },
+    {
+      "slug": "the-renal-project-s1-e14",
+      "brandName": "The Renal Project",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/the-renal-project-home-dialysis-treatment/"
+    },
+    {
+      "slug": "morriko-pure-foods-s1-e14",
+      "brandName": "Morriko Pure Foods",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/morriko-pure-foods-fruit-based-snacks/"
+    },
+    {
+      "slug": "good-good-piggy-s1-e14",
+      "brandName": "Good Good Piggy",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/good-good-piggy-edfintech-startup/"
+    },
+    {
+      "slug": "hammer-lifestyle-s1-e15",
+      "brandName": "Hammer Lifestyle",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/hammer-lifestyle-smart-audio-products/"
+    },
+    {
+      "slug": "pntrobotics-s1-e15",
+      "brandName": "PNTRobotics",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/pnt-robotics-and-automation-solutions/"
+    },
+    {
+      "slug": "cocofit-s1-e15",
+      "brandName": "Cocofit",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "bamboo-india-s1-e16",
+      "brandName": "Bamboo India",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/bamboo-india-bamboo-products-business/"
+    },
+    {
+      "slug": "flying-fur-s1-e16",
+      "brandName": "Flying Fur",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/flying-fur-mobile-pet-grooming-service/"
+    },
+    {
+      "slug": "beyond-water-s1-e16",
+      "brandName": "Beyond Water",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/beyond-water-liquid-water-enhancer-business/"
+    },
+    {
+      "slug": "let-s-try-s1-e16",
+      "brandName": "Let's Try",
+      "status": "enriched",
+      "founders": 4,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/lets-try-healthy-snacks-startup-gets-investment/"
+    },
+    {
+      "slug": "find-your-kicks-india-s1-e17",
+      "brandName": "Find Your Kicks India",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "aas-vidyalaya-s1-e17",
+      "brandName": "Aas Vidyalaya",
+      "status": "enriched",
+      "founders": 2,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/aas-vidyalaya-online-learning-for-students/"
+    },
+    {
+      "slug": "outbox-s1-e17",
+      "brandName": "Outbox",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/outbox-surprise-event-planning-custom-celebrations/"
+    },
+    {
+      "slug": "road-bounce-s1-e17",
+      "brandName": "Road Bounce",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/roadbounce-ai-powered-road-safety-tech-pitch/"
+    },
+    {
+      "slug": "mommy-s-kitchen-s1-e18",
+      "brandName": "Mommy's Kitchen",
+      "status": "enriched",
+      "founders": 3,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/mommys-kitchen-thin-crust-pizza-business/"
+    },
+    {
+      "slug": "india-hempand-co-s1-e18",
+      "brandName": "India Hempand Co",
+      "status": "enriched",
+      "founders": 1,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/india-hemp-co-hemp-superfood/"
+    },
+    {
+      "slug": "otua-s1-e18",
+      "brandName": "Otua",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "anthyesti-s1-e18",
+      "brandName": "Anthyesti",
+      "status": "enriched",
+      "founders": 1,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/anthyesti-funeral-services-business/"
+    },
+    {
+      "slug": "ethik-s1-e19",
+      "brandName": "Ethik",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/ethik/"
+    },
+    {
+      "slug": "we-stock-s1-e19",
+      "brandName": "We STOCK",
+      "status": "enriched",
+      "founders": 2,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/westock-livestock-health-monitoring-ai/"
+    },
+    {
+      "slug": "keto-india-s1-e19",
+      "brandName": "Keto India",
+      "status": "enriched",
+      "founders": 1,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/keto-india-personalized-ketogenic-diet/"
+    },
+    {
+      "slug": "magiclock-s1-e19",
+      "brandName": "Magiclock",
+      "status": "enriched",
+      "founders": 3,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/magic-lock-gas-leakage-protection-device/"
+    },
+    {
+      "slug": "the-state-plate-s1-e20",
+      "brandName": "The State Plate",
+      "status": "enriched",
+      "founders": 2,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/the-state-plate/"
+    },
+    {
+      "slug": "bakarmax-s1-e20",
+      "brandName": "Bakarmax",
+      "status": "enriched",
+      "founders": 1,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/bakarmax-webcomics-animation-studio/"
+    },
+    {
+      "slug": "inacan-s1-e20",
+      "brandName": "INACAN",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/in-a-can-cocktailsinvestment-founders-growth/"
+    },
+    {
+      "slug": "get-a-whey-s1-e21",
+      "brandName": "Get-A-Whey",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/get-a-whey-sugar-free-ice-cream/"
+    },
+    {
+      "slug": "sid07designs-s1-e21",
+      "brandName": "Sid07Designs",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-quirky-naari-s1-e21",
+      "brandName": "The Quirky Naari",
+      "status": "enriched",
+      "founders": 1,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/the-quirky-naari-custom-fashion-success/"
+    },
+    {
+      "slug": "hair-originals-s1-e22",
+      "brandName": "Hair Originals",
+      "status": "enriched",
+      "founders": 3,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/hair-originals-premium-human-hair-extensions/"
+    },
+    {
+      "slug": "poo-de-cologne-s1-e22",
+      "brandName": "Poo-de-Cologne",
+      "status": "enriched",
+      "founders": 1,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/poo-de-cologne-pre-toilet-spray/"
+    },
+    {
+      "slug": "moonshine-s1-e22",
+      "brandName": "Moonshine",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "falhari-s1-e22",
+      "brandName": "Falhari",
+      "status": "enriched",
+      "founders": 3,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/falhari-fresh-fruit-brand/"
+    },
+    {
+      "slug": "namhya-foods-s1-e23",
+      "brandName": "Namhya Foods",
+      "status": "enriched",
+      "founders": 1,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/namhya-foods-ayurvedic-food-startup/"
+    },
+    {
+      "slug": "urban-monkey-s1-e23",
+      "brandName": "Urban Monkey",
+      "status": "enriched",
+      "founders": 1,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/urban-monkey-streetwear-brand/"
+    },
+    {
+      "slug": "guardian-gears-s1-e23",
+      "brandName": "Guardian Gears",
+      "status": "enriched",
+      "founders": 2,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/guardian-gears-motorcycle-luggage-business/"
+    },
+    {
+      "slug": "modern-myth-s1-e23",
+      "brandName": "Modern Myth",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/modern-myth-vegan-leather-handbags/"
+    },
+    {
+      "slug": "the-sass-bar-s1-e24",
+      "brandName": "The Sass Bar",
+      "status": "enriched",
+      "founders": 1,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/the-sass-bar-artistic-vegan-soap-brand/"
+    },
+    {
+      "slug": "kgagrotech-s1-e24",
+      "brandName": "KGAgrotech",
+      "status": "enriched",
+      "founders": 1,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/kg-agrotech/"
+    },
+    {
+      "slug": "nuskha-kitchen-s1-e24",
+      "brandName": "Nuskha Kitchen",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "paws-india-s1-e25",
+      "brandName": "Paws India",
+      "status": "enriched",
+      "founders": 1,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/pawsindia-tech-driven-pet-products/"
+    },
+    {
+      "slug": "sunfox-technologies-s1-e25",
+      "brandName": "Sunfox Technologies",
+      "status": "enriched",
+      "founders": 1,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/sunfox-technologies-spandan-portable-ecg-device/"
+    },
+    {
+      "slug": "alpino-s1-e25",
+      "brandName": "Alpino",
+      "status": "enriched",
+      "founders": 4,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/alpino-roasted-peanut-products/"
+    },
+    {
+      "slug": "isak-fragrances-s1-e26",
+      "brandName": "Isak Fragrances",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "julaa-automation-s1-e26",
+      "brandName": "Julaa Automation",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "rare-planet-s1-e26",
+      "brandName": "Rare Planet",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "theka-coffee-s1-e27",
+      "brandName": "Theka Coffee",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "watt-technovations-s1-e27",
+      "brandName": "Watt Technovations",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "aliste-technologies-s1-e27",
+      "brandName": "Aliste Technologies",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "insurance-samadhan-s1-e27",
+      "brandName": "Insurance Samadhan",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "humpy-a2-s1-e28",
+      "brandName": "Humpy A2",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kunafa-world-s1-e28",
+      "brandName": "Kunafa World",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "gold-safe-solutions-s1-e28",
+      "brandName": "Gold Safe Solutions",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "wakao-foods-s1-e29",
+      "brandName": "Wakao Foods",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "pddfalcon-s1-e29",
+      "brandName": "PDDFalcon",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "play-box-tv-s1-e29",
+      "brandName": "Play Box TV",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sippline-s1-e30",
+      "brandName": "Sippline",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kabaddi-adda-s1-e30",
+      "brandName": "Kabaddi Adda",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "shadesof-spring-s1-e30",
+      "brandName": "Shadesof Spring",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "scholify-s1-e30",
+      "brandName": "Scholify",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "scrapshala-s1-e31",
+      "brandName": "Scrapshala",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sabjikothi-s1-e31",
+      "brandName": "Sabjikothi",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "ayu-rythm-s1-e31",
+      "brandName": "Ayu Rythm",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "astrix-s1-e31",
+      "brandName": "Astrix",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "thea-and-sid-s1-e32",
+      "brandName": "Thea And Sid",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "experential-etc-s1-e32",
+      "brandName": "Experential Etc",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "grow-fitter-s1-e32",
+      "brandName": "Grow Fitter",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "c3med-tech-s1-e32",
+      "brandName": "C3Med-Tech",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "colour-me-mad-cmm-s1-e33",
+      "brandName": "Colour Me Mad-CMM",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "mavi-s-s1-e33",
+      "brandName": "Mavi's",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "tweek-labs-s1-e33",
+      "brandName": "Tweek Labs",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "proxgy-s1-e33",
+      "brandName": "Proxgy",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nomad-food-project-s1-e34",
+      "brandName": "Nomad Food Project",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "twee-in-one-s1-e34",
+      "brandName": "Twee In One",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "green-protein-s1-e34",
+      "brandName": "Green Protein",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "on2cook-s1-e34",
+      "brandName": "On2Cook",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "jain-shikanji-s1-e35",
+      "brandName": "Jain Shikanji",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "woloo-s1-e35",
+      "brandName": "Woloo",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "elcare-india-s1-e35",
+      "brandName": "Elcare India",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "snea-kare-s1-e36",
+      "brandName": "Snea Kare",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "french-crown-s1-e36",
+      "brandName": "French Crown",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "store-my-goods-s1-e36",
+      "brandName": "Store My Goods",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "devnagri-s1-e36",
+      "brandName": "Devnagri",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "wit-blox-s1-e0",
+      "brandName": "Wit Blox",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kineer-s1-e0",
+      "brandName": "Kineer",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "pi-chem-s1-e0",
+      "brandName": "Pi Chem",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "clensta-s1-e0",
+      "brandName": "Clensta",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "infiniti-insects-s1-e0",
+      "brandName": "Infiniti Insects",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "ashwa-pro-s1-e0",
+      "brandName": "Ashwa Pro",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "mine4nine-s1-e0",
+      "brandName": "Mine4Nine",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "studio-beej-s1-e0",
+      "brandName": "Studio Beej",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sattuz-s1-e0",
+      "brandName": "Sattuz",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "scintiglo-s1-e0",
+      "brandName": "Scintiglo",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "glii-s1-e0",
+      "brandName": "Glii",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "stanlee-india-s1-e0",
+      "brandName": "Stanlee India",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "space-kidz-india-s1-e0",
+      "brandName": "Space Kidz India",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "urban-naps-s1-e0",
+      "brandName": "Urban Naps",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "gizmoswala-s1-e0",
+      "brandName": "Gizmoswala",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "zypp-electric-s1-e0",
+      "brandName": "Zypp Electric",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "picsniff-s1-e0",
+      "brandName": "Picsniff",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "deciwood-s1-e0",
+      "brandName": "Deciwood",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "happy-bar-s1-e0",
+      "brandName": "Happy Bar",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "tathastulive-s1-e0",
+      "brandName": "Tathastulive",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "bandsand-cups-s1-e0",
+      "brandName": "Bandsand Cups",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "my-wealth-protector-s1-e0",
+      "brandName": "My Wealth Protector",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-iris-s1-e0",
+      "brandName": "The Iris",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "canebot-s1-e0",
+      "brandName": "Canebot",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "oye-delhi-oye-s1-e0",
+      "brandName": "Oye Delhi Oye",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "inali-assistive-tech-s1-e0",
+      "brandName": "Inali Assistive Tech",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "meera-s-celebrations-s1-e0",
+      "brandName": "Meera's Celebrations",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "artment-s1-e0",
+      "brandName": "Artment",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "powertree-s1-e0",
+      "brandName": "Powertree",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "eume-s1-e0",
+      "brandName": "Eume",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "hoovu-s2-e1",
+      "brandName": "Hoovu",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "dorji-s2-e1",
+      "brandName": "Dorji",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "recode-s2-e1",
+      "brandName": "Recode",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "very-much-indian-s2-e2",
+      "brandName": "Very Much Indian",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/very-much-indian-handwoven-paithani-sarees/"
+    },
+    {
+      "slug": "watchout-wearables-s2-e2",
+      "brandName": "Watchout Wearables",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/watchout-wearables-smartwatches-for-kids-senior-citizens/"
+    },
+    {
+      "slug": "soup-x-s2-e2",
+      "brandName": "Soup X",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/soupx-healthy-soups-and-soup-based-meals/"
+    },
+    {
+      "slug": "atmosphere-s2-e3",
+      "brandName": "ATMOSPHERE",
+      "status": "enriched",
+      "founders": 2,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/atmosphere-kombucha-probiotic-kombucha-brand/"
+    },
+    {
+      "slug": "stage-s2-e3",
+      "brandName": "Stage",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/stage-ott-platform-indias-first-regional-ott-platform/"
+    },
+    {
+      "slug": "girgit-s2-e3",
+      "brandName": "Girgit",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/girgit-color-changing-apparel-innovation-in-fashion/"
+    },
+    {
+      "slug": "gear-head-motors-s2-e4",
+      "brandName": "Gear Head Motors",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/gear-head-motors-electric-bicycles-and-tricycles/"
+    },
+    {
+      "slug": "patil-kaki-s2-e4",
+      "brandName": "Patil Kaki",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/patil-kaki-home-style-hygienic-snacks/"
+    },
+    {
+      "slug": "brandsdaddy-s2-e4",
+      "brandName": "Brandsdaddy",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/brandsdaddy-automatic-fire-extinguisher/"
+    },
+    {
+      "slug": "winston-s2-e5",
+      "brandName": "Winston",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/winston-salon-quality-beauty-at-home/"
+    },
+    {
+      "slug": "flatheads-s2-e5",
+      "brandName": "Flatheads",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/flatheads-the-sustainable-sneaker-brand/"
+    },
+    {
+      "slug": "organic-smokes-s2-e5",
+      "brandName": "Organic Smokes",
+      "status": "enriched",
+      "founders": 3,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/organic-smokes-herbal-cigarettes/"
+    },
+    {
+      "slug": "tea-fit-s2-e6",
+      "brandName": "Tea Fit",
+      "status": "enriched",
+      "founders": 1,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/teafit-the-ayurvedic-sugar-free-iced-tea/"
+    },
+    {
+      "slug": "haqdarshak-s2-e6",
+      "brandName": "Haqdarshak",
+      "status": "enriched",
+      "founders": 1,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/haqdarshak-availing-government-schemes/"
+    },
+    {
+      "slug": "bhaskar-s-puranpoli-ghar-s2-e6",
+      "brandName": "Bhaskar's Puranpoli Ghar",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/bhaskars-puranpoli-ghar-maharashtrian-puranpoli-brand/"
+    },
+    {
+      "slug": "gunjan-apps-studios-s2-e7",
+      "brandName": "Gunjan Apps Studios",
+      "status": "enriched",
+      "founders": 2,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/gunjanapps-studios-android-app-development/"
+    },
+    {
+      "slug": "the-simply-salad-s2-e7",
+      "brandName": "The Simply Salad",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/the-simply-salad-healthy-cloud-kitchen/"
+    },
+    {
+      "slug": "ayu-synk-s2-e7",
+      "brandName": "Ayu Synk",
+      "status": "enriched",
+      "founders": 3,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/ayusynk-digital-stethoscope-innovation/"
+    },
+    {
+      "slug": "atypical-advantage-s2-e8",
+      "brandName": "Atypical Advantage",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/atypical-advantage-specially-abled-talent/"
+    },
+    {
+      "slug": "house-of-chikankari-s2-e8",
+      "brandName": "House Of Chikankari",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/house-of-chikankari-ethnicwear/"
+    },
+    {
+      "slug": "magic-of-memories-s2-e8",
+      "brandName": "Magic Of Memories",
+      "status": "enriched",
+      "founders": 1,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/magic-of-memories-keepsake-jewellery/"
+    },
+    {
+      "slug": "paradyes-s2-e9",
+      "brandName": "Paradyes",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/paradyes-semi-permanent-hair-dyes/"
+    },
+    {
+      "slug": "nestroots-s2-e9",
+      "brandName": "Nestroots",
+      "status": "enriched",
+      "founders": 1,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/nestroots-home-decor-furniture/"
+    },
+    {
+      "slug": "zillionaire-s2-e10",
+      "brandName": "Zillionaire",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/zillionaire-trendy-iced-out-jewelry/"
+    },
+    {
+      "slug": "credmate-s2-e10",
+      "brandName": "Credmate",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/credmate-money-management-solution-for-lenders/"
+    },
+    {
+      "slug": "freebowler-s2-e10",
+      "brandName": "Freebowler",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/freebowler-automatic-bowling-machine/"
+    },
+    {
+      "slug": "abcsports-and-fitness-s2-e11",
+      "brandName": "ABCSports&Fitness",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "primebook-s2-e11",
+      "brandName": "Primebook",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/primebook-android-laptops/"
+    },
+    {
+      "slug": "daily-dump-s2-e11",
+      "brandName": "Daily Dump",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/daily-dump-waste-management/"
+    },
+    {
+      "slug": "ghar-soaps-s2-e12",
+      "brandName": "Ghar Soaps",
+      "status": "enriched",
+      "founders": 2,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/ghar-soaps-100-natural-handcrafted-skincare/"
+    },
+    {
+      "slug": "janitri-s2-e12",
+      "brandName": "Janitri",
+      "status": "enriched",
+      "founders": 1,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/janitri-pregnancy-monitoring-device/"
+    },
+    {
+      "slug": "jaipur-watch-company-s2-e12",
+      "brandName": "Jaipur Watch Company",
+      "status": "enriched",
+      "founders": 1,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/jaipur-watch-company-micro-luxury-watch-brand/"
+    },
+    {
+      "slug": "inside-fpv-s2-e13",
+      "brandName": "Inside FPV",
+      "status": "enriched",
+      "founders": 3,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/inside-fpv-plug-and-fly-fpv-drone-brand/"
+    },
+    {
+      "slug": "angrakhaa-s2-e13",
+      "brandName": "Angrakhaa",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/angrakhaa-size-inclusive-fashion-for-all/"
+    },
+    {
+      "slug": "diabexy-s2-e13",
+      "brandName": "Diabexy",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/diabexy-natural-diabetic-food-products/"
+    },
+    {
+      "slug": "kyari-s2-e14",
+      "brandName": "Kyari",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/kyari-transforming-indoor-spaces-with-smart-plant-decor/"
+    },
+    {
+      "slug": "mopp-foods-s2-e14",
+      "brandName": "Mopp Foods",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/mopp-foods-innovative-indian-street-food/"
+    },
+    {
+      "slug": "econiture-s2-e14",
+      "brandName": "Econiture",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/econiture-plastic-recycled-furniture/"
+    },
+    {
+      "slug": "dobiee-s2-e15",
+      "brandName": "Dobiee",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/dobiee-candy-manufacturer-sweets/"
+    },
+    {
+      "slug": "fast-beetle-s2-e15",
+      "brandName": "Fast Beetle",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/fastbeetle-last-mile-delivery-in-kashmir/"
+    },
+    {
+      "slug": "pflow-s2-e15",
+      "brandName": "Pflow",
+      "status": "enriched",
+      "founders": 2,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/p-flow-urological-device-period-panty/"
+    },
+    {
+      "slug": "vsmani-s2-e16",
+      "brandName": "VSMani",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sepal-s2-e16",
+      "brandName": "Sepal",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/sepal-innovative-motorcycle-canopy/"
+    },
+    {
+      "slug": "solinas-s2-e16",
+      "brandName": "Solinas",
+      "status": "enriched",
+      "founders": 4,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/solinas-water-sanitation-asset-management/"
+    },
+    {
+      "slug": "avimee-herbal-s2-e17",
+      "brandName": "Avimee Herbal",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/avimee-herbal-ayurvedic-hair-skincare-startup/"
+    },
+    {
+      "slug": "eyenic-s2-e17",
+      "brandName": "eyenic",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/eyenic-affordable-stylish-eyewear-for-indians/"
+    },
+    {
+      "slug": "ekatra-s2-e17",
+      "brandName": "ekatra",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/ekatra-handmade-stationery-lifestyle-brand/"
+    },
+    {
+      "slug": "raasa-s2-e18",
+      "brandName": "Raasa",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "neo-motion-s2-e18",
+      "brandName": "Neo Motion",
+      "status": "enriched",
+      "founders": 3,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/neomotion-motorized-wheelchair/"
+    },
+    {
+      "slug": "licksters-s2-e18",
+      "brandName": "licksters",
+      "status": "enriched",
+      "founders": 2,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/licksters-gourmet-popsicles-ice-cream-bars/"
+    },
+    {
+      "slug": "sayonara-s2-e18",
+      "brandName": "Sayonara",
+      "status": "enriched",
+      "founders": 1,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/sayonara-modern-saree-petticoat/"
+    },
+    {
+      "slug": "pmv-s2-e19",
+      "brandName": "PMV",
+      "status": "enriched",
+      "founders": 1,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/pmv-indias-first-micro-electric-car/"
+    },
+    {
+      "slug": "spice-story-s2-e19",
+      "brandName": "Spice Story",
+      "status": "enriched",
+      "founders": 3,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/spice-story-authentic-indian-chutneys/"
+    },
+    {
+      "slug": "bullspree-s2-e19",
+      "brandName": "Bullspree",
+      "status": "enriched",
+      "founders": 3,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/bullspree-gamified-stock-market-learning-app/"
+    },
+    {
+      "slug": "snitch-s2-e20",
+      "brandName": "Snitch",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "portl-s2-e20",
+      "brandName": "Portl",
+      "status": "enriched",
+      "founders": 3,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/portl-ai-powered-interactive-fitness-mirror/"
+    },
+    {
+      "slug": "fat-to-slim-s2-e20",
+      "brandName": "Fat To Slim",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "cheese-cake-and-co-s2-e21",
+      "brandName": "Cheese Cake&Co.",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/cheesecake-co-luxury-cheesecake-brand/"
+    },
+    {
+      "slug": "dabble-s2-e21",
+      "brandName": "Dabble",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/dabble-toxin-free-crayons/"
+    },
+    {
+      "slug": "cloud-tailor-s2-e21",
+      "brandName": "Cloud Tailor",
+      "status": "enriched",
+      "founders": 3,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/cloudtailor-fashion-and-tailoring/"
+    },
+    {
+      "slug": "be-unic-s2-e21",
+      "brandName": "Be Unic",
+      "status": "enriched",
+      "founders": 3,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/beunic-gender-inclusive-lifestyle/"
+    },
+    {
+      "slug": "broomees-s2-e22",
+      "brandName": "Broomees",
+      "status": "enriched",
+      "founders": 3,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/broomees-professional-home-services/"
+    },
+    {
+      "slug": "ravel-s2-e22",
+      "brandName": "Ravel",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/ravel-personalized-haircare-startup/"
+    },
+    {
+      "slug": "honey-veda-s2-e22",
+      "brandName": "Honey Veda",
+      "status": "enriched",
+      "founders": 2,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/honeyveda-pure-honey-products/"
+    },
+    {
+      "slug": "pad-care-s2-e23",
+      "brandName": "Pad Care",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/padcare-menstrual-waste-recycling/"
+    },
+    {
+      "slug": "swadeshi-blessings-s2-e23",
+      "brandName": "Swadeshi Blessings",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/swadeshi-blessings-handcrafted-cookware/"
+    },
+    {
+      "slug": "oll-s2-e23",
+      "brandName": "OLL",
+      "status": "enriched",
+      "founders": 1,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/oll-online-live-learning-platform/"
+    },
+    {
+      "slug": "febris-s2-e23",
+      "brandName": "Febris",
+      "status": "enriched",
+      "founders": 1,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/febris-stylish-medical-wear/"
+    },
+    {
+      "slug": "geeani-s2-e24",
+      "brandName": "Geeani",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/geeani-electric-tractors-for-small-farmers/"
+    },
+    {
+      "slug": "amore-s2-e24",
+      "brandName": "Amore",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "leafy-affair-s2-e24",
+      "brandName": "Leafy Affair",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "scrap-uncle-s2-e25",
+      "brandName": "Scrap Uncle",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/scrapuncle-scrap-recycling-startup/"
+    },
+    {
+      "slug": "sharma-ji-ki-aata-s2-e25",
+      "brandName": "Sharma Ji Ki Aata",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "manetain-s2-e25",
+      "brandName": "Manetain",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/manetain-curly-haircare-brand/"
+    },
+    {
+      "slug": "gavin-paris-s2-e26",
+      "brandName": "Gavin Paris",
+      "status": "enriched",
+      "founders": 2,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/gavin-paris-streetwear-brand-for-gen-z/"
+    },
+    {
+      "slug": "un-stop-s2-e26",
+      "brandName": "Un Stop",
+      "status": "enriched",
+      "founders": 1,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/unstop-career-hiring-platform-for-students/"
+    },
+    {
+      "slug": "blue-tea-s2-e26",
+      "brandName": "Blue Tea",
+      "status": "enriched",
+      "founders": 2,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/bluetea-herbal-tea-brand-with-global-reach/"
+    },
+    {
+      "slug": "the-green-snack-s2-e27",
+      "brandName": "The Green Snack",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "hobby-india-s2-e27",
+      "brandName": "Hobby India",
+      "status": "enriched",
+      "founders": 3,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/hobby-india-diy-art-craft-brand/"
+    },
+    {
+      "slug": "flhexible-s2-e27",
+      "brandName": "Flhexible",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/flhexible-space-saving-modular-paper-furniture-brand/"
+    },
+    {
+      "slug": "up-thrust-s2-e27",
+      "brandName": "Up Thrust",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "zoff-s2-e28",
+      "brandName": "Zoff",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/zoff-cold-ground-spices-brand/"
+    },
+    {
+      "slug": "desi-toys-s2-e28",
+      "brandName": "Desi Toys",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/desi-toys-reviving-indian-traditional-toys/"
+    },
+    {
+      "slug": "cloud-worx-s2-e28",
+      "brandName": "Cloud Worx",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/cloudworx-metaverse-platform-for-digital-twins/"
+    },
+    {
+      "slug": "mahantam-s2-e29",
+      "brandName": "Mahantam",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/mahantam/"
+    },
+    {
+      "slug": "mind-peers-s2-e29",
+      "brandName": "Mind Peers",
+      "status": "enriched",
+      "founders": 2,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/mindpeers-ai-based-mental-health-app/"
+    },
+    {
+      "slug": "barosi-s2-e29",
+      "brandName": "Barosi",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/barosi-organic-milk-natural-food-brand/"
+    },
+    {
+      "slug": "daryaganj-s2-e30",
+      "brandName": "Daryaganj",
+      "status": "enriched",
+      "founders": 3,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/daryaganj-iconic-north-indian-restaurant-chain/"
+    },
+    {
+      "slug": "dhruv-vidyut-s2-e30",
+      "brandName": "Dhruv Vidyut",
+      "status": "enriched",
+      "founders": 1,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/dhruv-vidyut-electric-bicycle-conversion-kit/"
+    },
+    {
+      "slug": "cellbell-s2-e30",
+      "brandName": "CELLBELL",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/cellbell-ergonomic-gaming-executive-chairs/"
+    },
+    {
+      "slug": "tipayi-s2-e31",
+      "brandName": "Tipayi",
+      "status": "enriched",
+      "founders": 1,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/tipayi-wooden-balance-bikes-for-kids/"
+    },
+    {
+      "slug": "digi-qure-s2-e31",
+      "brandName": "Digi Qure",
+      "status": "enriched",
+      "founders": 1,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/digiqure-affordable-rural-telemedicine-clinics/"
+    },
+    {
+      "slug": "nirmalaya-s2-e31",
+      "brandName": "Nirmalaya",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "pabiben-s2-e32",
+      "brandName": "Pabiben",
+      "status": "enriched",
+      "founders": 3,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/pabiben-handcrafted-items/"
+    },
+    {
+      "slug": "homestrap-s2-e32",
+      "brandName": "Homestrap",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/homestrap-home-organizer-brand/"
+    },
+    {
+      "slug": "u-breathe-s2-e32",
+      "brandName": "u Breathe",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/ubreathe-nature-powered-air-purifier/"
+    },
+    {
+      "slug": "deyor-s2-e32",
+      "brandName": "Deyor",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/deyor-ai-travel-planning-platform-for-adventurers/"
+    },
+    {
+      "slug": "i-mumz-s2-e33",
+      "brandName": "i Mumz",
+      "status": "enriched",
+      "founders": 3,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/imumz-ai-pregnancy-care-app-backed-by-science/"
+    },
+    {
+      "slug": "the-healthy-binge-s2-e33",
+      "brandName": "The Healthy Binge",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/the-healthy-binge/"
+    },
+    {
+      "slug": "freakins-s2-e33",
+      "brandName": "Freakins",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/freakins-fast-fashion-for-indian-women/"
+    },
+    {
+      "slug": "perfora-s2-e34",
+      "brandName": "Perfora",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/perfora-oral-care-products/"
+    },
+    {
+      "slug": "mid-night-angels-by-pc-s2-e34",
+      "brandName": "Mid Night Angels By PC",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "cure-see-s2-e34",
+      "brandName": "Cure See",
+      "status": "enriched",
+      "founders": 3,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/curesee/"
+    },
+    {
+      "slug": "medu-lance-s2-e35",
+      "brandName": "Medu Lance",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/medulance-tech-driven-ambulance-services/"
+    },
+    {
+      "slug": "cakelicious-s2-e35",
+      "brandName": "Cakelicious",
+      "status": "enriched",
+      "founders": 2,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/cakelicious-preservative-free-cake-tubs/"
+    },
+    {
+      "slug": "bowled-io-s2-e35",
+      "brandName": "Bowled.io",
+      "status": "enriched",
+      "founders": 2,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/bowled-io-real-time-fantasy-cricket-gaming/"
+    },
+    {
+      "slug": "toyshine-s2-e35",
+      "brandName": "Toyshine",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/toyshine-educational-toys-brands-journey/"
+    },
+    {
+      "slug": "neuphony-s2-e36",
+      "brandName": "neuphony",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "amrutam-s2-e36",
+      "brandName": "Amrutam",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "holo-kitab-s2-e36",
+      "brandName": "Holo Kitab",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "zoe-s2-e37",
+      "brandName": "Zoe",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "hornback-s2-e37",
+      "brandName": "Hornback",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "malaki-s2-e37",
+      "brandName": "Malaki",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nanoclean-s2-e37",
+      "brandName": "nanoclean",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "desmond-ji-s2-e38",
+      "brandName": "Desmond Ji",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "cremeitalia-s2-e38",
+      "brandName": "Cremeitalia",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nawgati-s2-e38",
+      "brandName": "nawgati",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "swytchd-s2-e38",
+      "brandName": "Swytchd",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "glad-ful-s2-e39",
+      "brandName": "Glad Ful",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "pharmallama-s2-e39",
+      "brandName": "Pharmallama",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "crave-raja-foods-s2-e39",
+      "brandName": "Crave Raja Foods",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "vaperfume-s2-e39",
+      "brandName": "VAPerfume",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "hood-s2-e40",
+      "brandName": "Hood",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "twisting-scoops-s2-e40",
+      "brandName": "Twisting Scoops",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "growi-t-s2-e40",
+      "brandName": "GROWi T",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "makino-s2-e41",
+      "brandName": "Makino",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "trunome-s2-e41",
+      "brandName": "Trunome",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "wol3d-s2-e41",
+      "brandName": "Wol3D",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "what-s-up-wellness-s2-e41",
+      "brandName": "What's Up Wellness",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "proost-beer-s2-e42",
+      "brandName": "Proost Beer",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "dr-cubes-s2-e42",
+      "brandName": "Dr Cubes",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "metro-ride-s2-e42",
+      "brandName": "Metro Ride",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "conker-s2-e42",
+      "brandName": "Conker",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "wtf-s2-e43",
+      "brandName": "WTF",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "funngro-s2-e43",
+      "brandName": "funngro",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "aadvik-s2-e43",
+      "brandName": "Aadvik",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "oyehappy-s2-e43",
+      "brandName": "oyehappy",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "healthy-master-s2-e44",
+      "brandName": "Healthy Master",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kitsons-s2-e44",
+      "brandName": "Kitsons",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "london-bubble-s2-e44",
+      "brandName": "London Bubble",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "waggy-zone-s2-e44",
+      "brandName": "Waggy Zone",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nutri-cook-s2-e45",
+      "brandName": "Nutri Cook",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "subhag-s2-e45",
+      "brandName": "Subhag",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "singh-styled-s2-e45",
+      "brandName": "Singh Styled",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "zsports-tech-s2-e46",
+      "brandName": "ZSports Tech",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-plated-project-s2-e46",
+      "brandName": "The Plated Project",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "vsnap-u-s2-e46",
+      "brandName": "Vsnap U",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-healthy-factory-s2-e46",
+      "brandName": "The Healthy Factory",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "brevistay-s2-e47",
+      "brandName": "Brevistay",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "soul-up-s2-e47",
+      "brandName": "Soul Up",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-big-book-box-chapter-one-books-s2-e47",
+      "brandName": "The Big Book Box Chapter One Books",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "rubans-s2-e48",
+      "brandName": "Rubans",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "same-notification-s2-e48",
+      "brandName": "Same Notification",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "bottom-line-sprays-s2-e48",
+      "brandName": "Bottom Line Sprays",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "lil-goodness-s2-e48",
+      "brandName": "Lil Goodness",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "forever-modest-s2-e49",
+      "brandName": "Forever Modest",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sahayatha-s2-e49",
+      "brandName": "Sahayatha",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "wicked-gud-s2-e49",
+      "brandName": "Wicked Gud",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "maisha-s2-e49",
+      "brandName": "maisha",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nish-hair-s2-e50",
+      "brandName": "Nish Hair",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "mybyk-s2-e50",
+      "brandName": "MYBYK",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "godesi-s2-e51",
+      "brandName": "GODESi",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "tac-s2-e51",
+      "brandName": "TAC",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "naara-aaba-s2-e51",
+      "brandName": "Naara-Aaba",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "stylo-bug-s2-e51",
+      "brandName": "Stylo Bug",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "zen-onco-s2-e0",
+      "brandName": "Zen Onco",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "honest-home-s3-e1",
+      "brandName": "Honest Home",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "adil-qadri-s3-e1",
+      "brandName": "Adil Qadri",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/adil-qadri/"
+    },
+    {
+      "slug": "conscious-chemist-s3-e1",
+      "brandName": "Conscious Chemist",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/conscious-chemist-intelligent-beauty-products/"
+    },
+    {
+      "slug": "the-cinnamon-kitchen-s3-e2",
+      "brandName": "The Cinnamon Kitchen",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/the-cinnamon-kitchen-plant-based-bakery/"
+    },
+    {
+      "slug": "wtf-gyms-s3-e2",
+      "brandName": "Wtf Gyms",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "intervue-s3-e2",
+      "brandName": "Intervue",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/intervue-ai-powered-recruitment-startups-platform/"
+    },
+    {
+      "slug": "rod-bez-s3-e3",
+      "brandName": "Rod Bez",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/rodbez-taxi-service-bihar-based-ride-hailing-startup/"
+    },
+    {
+      "slug": "blix-s3-e3",
+      "brandName": "Blix",
+      "status": "enriched",
+      "founders": 1,
+      "features": 1,
+      "sourceUrl": "https://sharktank-india.com/blix-stem-learning-kits-with-interactive-science-technology/"
+    },
+    {
+      "slug": "homversity-s3-e3",
+      "brandName": "Homversity",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/homversity-digitalizing-student-housing-in-india/"
+    },
+    {
+      "slug": "turms-s3-e4",
+      "brandName": "TURMS",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "mintree-s3-e4",
+      "brandName": "mintree",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/mintree-organic-beauty-sensation/"
+    },
+    {
+      "slug": "80wash-s3-e4",
+      "brandName": "80Wash",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/80-wash-the-waterless-washing-machine/"
+    },
+    {
+      "slug": "dil-foods-s3-e5",
+      "brandName": "Dil Foods",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/dil-foods-virtual-restaurant-service/"
+    },
+    {
+      "slug": "aikavach-panoplia-s3-e5",
+      "brandName": "AIKavach/Panoplia",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "bartisans-s3-e5",
+      "brandName": "Bartisans",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/bartisans-cocktail-and-mocktail-brand/"
+    },
+    {
+      "slug": "aretto-s3-e6",
+      "brandName": "Aretto",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kalakaram-s3-e6",
+      "brandName": "Kalakaram",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nabhi-sutra-s3-e6",
+      "brandName": "Nabhi Sutra",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "zorko-s3-e7",
+      "brandName": "Zorko",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "tramboo-s3-e7",
+      "brandName": "Tramboo",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "we-hear-s3-e7",
+      "brandName": "We Hear",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "tiggle-s3-e8",
+      "brandName": "Tiggle",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "wyldcard-s3-e8",
+      "brandName": "WYLDCard",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "upliance-ai-s3-e8",
+      "brandName": "upliance.ai",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "pizza-galleria-s3-e9",
+      "brandName": "Pizza Galleria",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "ai-cars-s3-e9",
+      "brandName": "Ai Cars",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "rooftop-app-s3-e9",
+      "brandName": "Rooftop App",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "goenchi-feni-s3-e10",
+      "brandName": "Goenchi Feni",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "arata-s3-e10",
+      "brandName": "Arata",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "vecros-s3-e10",
+      "brandName": "Vecros",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "gud-gum-s3-e11",
+      "brandName": "Gud Gum",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "eva-scalp-s3-e11",
+      "brandName": "Eva Scalp",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "elitty-s3-e11",
+      "brandName": "Elitty",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "honey-twigs-s3-e12",
+      "brandName": "Honey Twigs",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "koparo-s3-e12",
+      "brandName": "Koparo",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "2ballz-s3-e12",
+      "brandName": "2Ballz",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "jewel-box-s3-e13",
+      "brandName": "Jewel Box",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "daak-room-s3-e13",
+      "brandName": "Daak Room",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nuvedo-s3-e13",
+      "brandName": "Nuvedo",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "walk-s3-e14",
+      "brandName": "WALK",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "raja-rani-coaching-s3-e14",
+      "brandName": "Raja Rani Coaching",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "decode-age-s3-e14",
+      "brandName": "Decode Age",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "alittle-extra-s3-e15",
+      "brandName": "ALittle Extra",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "assembly-s3-e15",
+      "brandName": "Assembly",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nasher-miles-s3-e15",
+      "brandName": "Nasher Miles",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "alt-co-s3-e16",
+      "brandName": "Alt Co",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "without-s3-e16",
+      "brandName": "Without",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kibo-s3-e16",
+      "brandName": "Kibo",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "vold-s3-e17",
+      "brandName": "VOLD",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "quirksmith-s3-e17",
+      "brandName": "Quirksmith",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "urban-space-s3-e17",
+      "brandName": "Urban Space",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "hyper-lab-s3-e18",
+      "brandName": "Hyper Lab",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "eco-biotraps-s3-e18",
+      "brandName": "Eco Biotraps",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "hoora-s3-e18",
+      "brandName": "Hoora",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "yes-madam-s3-e19",
+      "brandName": "Yes Madam",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "zerodor-s3-e19",
+      "brandName": "Zerodor",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "toffee-coffee-roasters-s3-e19",
+      "brandName": "Toffee Coffee Roasters",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "push-sports-s3-e20",
+      "brandName": "Push Sports",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "orbo-s3-e20",
+      "brandName": "ORBO",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "cannazo-india-s3-e20",
+      "brandName": "Cannazo India",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "chefling-s3-e21",
+      "brandName": "Chefling",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "intense-focus-s3-e21",
+      "brandName": "Intense Focus",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "millet-amma-s3-e21",
+      "brandName": "Millet Amma",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "d-chica-s3-e22",
+      "brandName": "D'chica",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "refit-s3-e22",
+      "brandName": "Refit",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "house-of-beauty-india-s3-e22",
+      "brandName": "House Of Beauty India",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "artinci-s3-e23",
+      "brandName": "Artinci",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-rage-room-s3-e23",
+      "brandName": "The Rage Room",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "aastey-s3-e23",
+      "brandName": "Aastey",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "matri-s3-e24",
+      "brandName": "Matri",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "rubbabu-s3-e24",
+      "brandName": "Rubbabu",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "gulabo-jaipur-s3-e24",
+      "brandName": "Gulabo Jaipur",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "arista-vault-s3-e25",
+      "brandName": "Arista Vault",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "to-hands-s3-e25",
+      "brandName": "To Hands",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "plus-gold-s3-e25",
+      "brandName": "Plus Gold",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "aroleap-s3-e26",
+      "brandName": "Aroleap",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "cosmix-s3-e26",
+      "brandName": "Cosmix",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "fabriclore-s3-e26",
+      "brandName": "Fabriclore",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "polish-me-pretty-s3-e27",
+      "brandName": "Polish Me Pretty",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "grid-mats-s3-e27",
+      "brandName": "Grid Mats",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "uncle-peters-pan-cakes-s3-e27",
+      "brandName": "Uncle Peters Pan Cakes",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "creative-hatti-s3-e28",
+      "brandName": "Creative Hatti",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "candid-men-s3-e28",
+      "brandName": "Candid Men",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "flyrobe-s3-e28",
+      "brandName": "Flyrobe",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "wise-life-s3-e29",
+      "brandName": "Wise Life",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "cervicheck-s3-e29",
+      "brandName": "Cervicheck",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "eatverse-s3-e29",
+      "brandName": "Eatverse",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "avataar-skincare-s3-e30",
+      "brandName": "Avataar Skincare",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "chalte-firte-mangalkaryalay-s3-e30",
+      "brandName": "Chalte Firte Mangalkaryalay",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kryzen-biotech-s3-e30",
+      "brandName": "Kryzen Biotech",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "fomo-s3-e31",
+      "brandName": "FOMO",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "model-verse-s3-e31",
+      "brandName": "Model Verse",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "vikrant-bikes-s3-e31",
+      "brandName": "Vikrant Bikes",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-shell-hair-s3-e32",
+      "brandName": "The Shell Hair",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "rize-s3-e32",
+      "brandName": "Rize",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "mepack-s3-e32",
+      "brandName": "MEPACK",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "bacca-bucci-s3-e33",
+      "brandName": "Bacca Bucci",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "vobble-s3-e33",
+      "brandName": "Vobble",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "be-unatural-s3-e33",
+      "brandName": "Be UNatural",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "erotissch-s3-e34",
+      "brandName": "Erotissch",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "niblerzz-s3-e34",
+      "brandName": "Niblerzz",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sorich-s3-e34",
+      "brandName": "Sorich",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "little-box-s3-e35",
+      "brandName": "Little Box",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "creme-castle-s3-e35",
+      "brandName": "Creme Castle",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "namakwali-s3-e35",
+      "brandName": "Namakwali",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "karibo-cosmetics-s3-e36",
+      "brandName": "Karibo Cosmetics",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "deeva-s3-e36",
+      "brandName": "Deeva",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "design-template-s3-e36",
+      "brandName": "Design Template",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sama-s3-e37",
+      "brandName": "Sama",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "golden-feathers-s3-e37",
+      "brandName": "Golden Feathers",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "myracle-io-s3-e37",
+      "brandName": "Myracle.io",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "cup-ji-s3-e38",
+      "brandName": "Cup-ji",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "atoddler-thing-s3-e38",
+      "brandName": "AToddler Thing",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "flexify-me-s3-e38",
+      "brandName": "Flexify Me",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "dharaksha-s3-e39",
+      "brandName": "Dharaksha",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "i-dream-career-s3-e39",
+      "brandName": "i Dream Career",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "rock-paper-rum-s3-e39",
+      "brandName": "Rock Paper Rum",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "fit-and-flex-s3-e40",
+      "brandName": "Fit&Flex",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sukham-s3-e40",
+      "brandName": "Sukham",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "smotect-s3-e40",
+      "brandName": "Smotect",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "katidhan-s3-e41",
+      "brandName": "Katidhan",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nemaai-s3-e41",
+      "brandName": "NEMAAI",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "maple-pods-s3-e41",
+      "brandName": "Maple Pods",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "spec-ops-s3-e42",
+      "brandName": "Spec Ops",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kaabil-kids-s3-e42",
+      "brandName": "Kaabil Kids",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "odd-giraffe-s3-e42",
+      "brandName": "Odd Giraffe",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nemocare-s3-e43",
+      "brandName": "Nemocare",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "why-so-blue-s3-e43",
+      "brandName": "Why So Blue",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "coratia-technologies-s3-e43",
+      "brandName": "Coratia Technologies",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "coolant-s3-e44",
+      "brandName": "Coolant",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "xmachines-s3-e44",
+      "brandName": "Xmachines",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "luvottica-s3-e44",
+      "brandName": "Luvottica",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "farm-didi-s3-e45",
+      "brandName": "Farm Didi",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "popcorn-s3-e45",
+      "brandName": "Popcorn",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "prorata-s3-e45",
+      "brandName": "Prorata",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "indigifts-s3-e46",
+      "brandName": "Indigifts",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "alien-versions-s3-e46",
+      "brandName": "Alien Versions",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "rocca-s3-e46",
+      "brandName": "Rocca",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kiko-live-s3-e47",
+      "brandName": "Kiko Live",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "melooha-s3-e47",
+      "brandName": "Melooha",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "futrstudios-s3-e47",
+      "brandName": "FUTRStudios",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "allter-s3-e48",
+      "brandName": "Allter",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "first-bud-organics-s3-e48",
+      "brandName": "First Bud Organics",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "shararat-s3-e48",
+      "brandName": "Shararat",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "competishun-s3-e49",
+      "brandName": "Competishun",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "bombay-closet-cleanse-s3-e49",
+      "brandName": "Bombay Closet Cleanse",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kiosk-kaffee-s3-e49",
+      "brandName": "Kiosk Kaffee",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "neon-attack-s3-e50",
+      "brandName": "Neon Attack",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "ptal-s3-e50",
+      "brandName": "PTal",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "road-pilot-s3-e50",
+      "brandName": "Road Pilot",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "smart-mop-s3-e51",
+      "brandName": "Smart Mop",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "lea-s3-e51",
+      "brandName": "Lea",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "krishna-rama-s3-e51",
+      "brandName": "$Krishna Rama",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "rentit4me-s3-e51",
+      "brandName": "Rentit4me",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "cool-the-globe-s3-e52",
+      "brandName": "Cool The Globe",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "canvaloop-s3-e52",
+      "brandName": "Canvaloop",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "digital-paani-s3-e52",
+      "brandName": "Digital Paani",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "faebeauty-s4-e1",
+      "brandName": "FAEBeauty",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/fae-beauty-gender-neutral-clean-beauty-revolution/"
+    },
+    {
+      "slug": "confect-s4-e1",
+      "brandName": "CONFECT",
+      "status": "enriched",
+      "founders": 1,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/confect/"
+    },
+    {
+      "slug": "indulge-s4-e1",
+      "brandName": "Indulge",
+      "status": "enriched",
+      "founders": 2,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/indulge-digital-consierge-service-for-hni/"
+    },
+    {
+      "slug": "blfabric-s4-e2",
+      "brandName": "BLFabric",
+      "status": "enriched",
+      "founders": 1,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/bl-fabric-online-designer-lehenga-brand/"
+    },
+    {
+      "slug": "culture-circle-s4-e2",
+      "brandName": "Culture Circle",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/culture-circle-revolutionizing-luxury-fashion-resale/"
+    },
+    {
+      "slug": "nexera-health-s4-e2",
+      "brandName": "Nexera Health",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/nexera-health-healthcare-platform-for-corporates/"
+    },
+    {
+      "slug": "nooe-s4-e3",
+      "brandName": "NOOE",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "go-zero-s4-e3",
+      "brandName": "Go Zero",
+      "status": "enriched",
+      "founders": 1,
+      "features": 8,
+      "sourceUrl": "https://sharktank-india.com/go-zero-zero-sugar-icecream-brand/"
+    },
+    {
+      "slug": "curve-electric-s4-e3",
+      "brandName": "Curve Electric",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/curve-electric-public-e-bike-sharing-system/"
+    },
+    {
+      "slug": "gudworld-s4-e4",
+      "brandName": "Gudworld",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/gudworld/"
+    },
+    {
+      "slug": "airth-s4-e4",
+      "brandName": "airth",
+      "status": "enriched",
+      "founders": 1,
+      "features": 5,
+      "sourceUrl": "https://sharktank-india.com/airth-portable-ac-air-purifier-for-clean-air/"
+    },
+    {
+      "slug": "one-dios-s4-e4",
+      "brandName": "One Dios",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/one-dios-the-ultimate-service-request-platform/"
+    },
+    {
+      "slug": "inner-gize-s4-e5",
+      "brandName": "Inner Gize",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/innergize-mental-health-with-wearable-technology/"
+    },
+    {
+      "slug": "personal-touch-skincare-s4-e5",
+      "brandName": "Personal Touch Skincare",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/personal-touch-skincare-premium-skincare-for-indian-skin/"
+    },
+    {
+      "slug": "kiwikisan-window-s4-e5",
+      "brandName": "KIWIKisan Window",
+      "status": "enriched",
+      "founders": 1,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/kiwi-kisan-window-experiencing-unique-flavors-of-india/"
+    },
+    {
+      "slug": "tripole-gear-s4-e6",
+      "brandName": "Tripole Gear",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "neosapien-s4-e6",
+      "brandName": "Neosapien",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/neosapien-ai-powered-wearables-technology/"
+    },
+    {
+      "slug": "miss-cheesecake-s4-e6",
+      "brandName": "Miss Cheesecake",
+      "status": "enriched",
+      "founders": 2,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/miss-cheesecake-gourmet-cheesecake-brand/"
+    },
+    {
+      "slug": "speed-kitchen-s4-e7",
+      "brandName": "Speed Kitchen",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/speed-kitchen-the-cloud-kitchen-startup/"
+    },
+    {
+      "slug": "mudgar-club-s4-e7",
+      "brandName": "Mudgar Club",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/mudgar-club-indias-ancient-fitness-tool/"
+    },
+    {
+      "slug": "imagi-make-s4-e7",
+      "brandName": "Imagi Make",
+      "status": "enriched",
+      "founders": 2,
+      "features": 6,
+      "sourceUrl": "https://sharktank-india.com/imagimake-educational-toy-brand/"
+    },
+    {
+      "slug": "beast-life-s4-e8",
+      "brandName": "Beast Life",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/beast-life-nutrition-supplements-brand/"
+    },
+    {
+      "slug": "go-devil-s4-e8",
+      "brandName": "Go Devil",
+      "status": "enriched",
+      "founders": 1,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/go-devil-size-inclusive-fashion-brand/"
+    },
+    {
+      "slug": "havintha-s4-e8",
+      "brandName": "Havintha",
+      "status": "enriched",
+      "founders": 1,
+      "features": 7,
+      "sourceUrl": "https://sharktank-india.com/havintha-ayurvedic-hair-skincare-brand/"
+    },
+    {
+      "slug": "nurturing-green-s4-e9",
+      "brandName": "Nurturing Green",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/nurturing-green-online-plant-nursery-brand/"
+    },
+    {
+      "slug": "kyari-s4-e9",
+      "brandName": "kyari",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/kyari-transforming-indoor-spaces-with-smart-plant-decor/"
+    },
+    {
+      "slug": "project-clay-s4-e10",
+      "brandName": "Project Clay",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/project-clay-online-college-counseling/"
+    },
+    {
+      "slug": "deni-bikes-s4-e10",
+      "brandName": "Deni Bikes",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "pretty-little-shop-s4-e10",
+      "brandName": "Pretty Little Shop",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "aquapeya-s4-e11",
+      "brandName": "Aquapeya",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/aquapeya-ready-to-drink-beverage-brand/"
+    },
+    {
+      "slug": "jarsh-s4-e11",
+      "brandName": "Jarsh",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/jarsh-iot-enabled-industrial-safety-solutions/"
+    },
+    {
+      "slug": "dacby-s4-e11",
+      "brandName": "DACBY",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/dacby-gaming-resale-platforms-journey/"
+    },
+    {
+      "slug": "shyle-s4-e12",
+      "brandName": "Shyle",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/shyle-handcrafted-silver-jewellery-brand/"
+    },
+    {
+      "slug": "savani-heritage-s4-e12",
+      "brandName": "Savani Heritage",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/savani-heritage-building-monuments-restoring-company/"
+    },
+    {
+      "slug": "sneakinn-s4-e12",
+      "brandName": "SNEAKINN",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/sneakinn-premium-bag-and-shoe-care-brand/"
+    },
+    {
+      "slug": "fupro-s4-e13",
+      "brandName": "fupro",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/fupro-affordable-high-tech-prosthetics-brand/"
+    },
+    {
+      "slug": "kanvas-s4-e13",
+      "brandName": "Kanvas",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/kanvas-handcrafted-art-inspired-footwear-brand/"
+    },
+    {
+      "slug": "ezo-s4-e13",
+      "brandName": "ezo",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/ezo/"
+    },
+    {
+      "slug": "seven-s4-e14",
+      "brandName": "Seven",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-future-animations-s4-e14",
+      "brandName": "The Future Animations",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "aignosis-s4-e14",
+      "brandName": "Aignosis",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/ai-gnosis-ai-diagnosis-of-autism/"
+    },
+    {
+      "slug": "rosha-s4-e15",
+      "brandName": "Rosha",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/rosha-wireless-lighting-brand/"
+    },
+    {
+      "slug": "make-my-payment-s4-e15",
+      "brandName": "Make My Payment",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/make-my-payment-automated-payment-reminder-app/"
+    },
+    {
+      "slug": "patch-up-s4-e15",
+      "brandName": "Patch Up",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/patchup-vitamin-patches-brand/"
+    },
+    {
+      "slug": "tikitoro-s4-e16",
+      "brandName": "tikitoro",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/tikitoro-skincare-brand-for-kids-teens/"
+    },
+    {
+      "slug": "ashva-s4-e16",
+      "brandName": "Ashva",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "aseem-shakti-s4-e16",
+      "brandName": "Aseem Shakti",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "rbdmachine-tools-s4-e17",
+      "brandName": "RBDMachine Tools",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "midas-paint-s4-e17",
+      "brandName": "Midas Paint",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "goodland-pickleball-s4-e17",
+      "brandName": "Goodland Pickleball",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-naturik-co-s4-e18",
+      "brandName": "The Naturik Co",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/the-naturik-co-preservative-free-health-foods/"
+    },
+    {
+      "slug": "metashot-s4-e18",
+      "brandName": "Metashot",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/metashot-smart-cricket-bat-for-virtual-gaming/"
+    },
+    {
+      "slug": "gabru-di-chaap-s4-e18",
+      "brandName": "Gabru Di Chaap",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/gabru-di-chaap-soyachaap-brand/"
+    },
+    {
+      "slug": "yaan-man-s4-e19",
+      "brandName": "Yaan Man",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/yaan-man/"
+    },
+    {
+      "slug": "sonic-lamb-s4-e19",
+      "brandName": "Sonic Lamb",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "woolah-s4-e19",
+      "brandName": "Woolah",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/woolah/"
+    },
+    {
+      "slug": "em5-s4-e20",
+      "brandName": "EM5",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/em5-luxury-perfume-brand/"
+    },
+    {
+      "slug": "woman-like-u-s4-e20",
+      "brandName": "Woman Like U",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "book-leaf-publishing-s4-e20",
+      "brandName": "Book Leaf Publishing",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/book-leaf-publishing-self-publishing-for-writers/"
+    },
+    {
+      "slug": "str8bat-s4-e21",
+      "brandName": "Str8bat",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/str8bat-deeptech-sports-company/"
+    },
+    {
+      "slug": "ruby-s-organics-s4-e21",
+      "brandName": "Ruby's Organics",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-good-doll-s4-e21",
+      "brandName": "The Good Doll",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/the-good-doll-rag-doll-brand/"
+    },
+    {
+      "slug": "schickwheel-s4-e22",
+      "brandName": "Schickwheel",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "clap-store-toys-s4-e22",
+      "brandName": "Clap Store Toys",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "raheja-solar-food-processing-s4-e22",
+      "brandName": "Raheja Solar Food Processing",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/raheja-solar-food-processing-solar-powered-dehydrators-for-farmers/"
+    },
+    {
+      "slug": "wanderlooms-s4-e23",
+      "brandName": "Wanderlooms",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "ugees-s4-e23",
+      "brandName": "Ugees",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "alt-f-coworking-s4-e23",
+      "brandName": "Alt.f Coworking",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/alt-f-co-working-office-spaces-for-startups/"
+    },
+    {
+      "slug": "burger-bae-s4-e24",
+      "brandName": "Burger Bae",
+      "status": "enriched",
+      "founders": 3,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/burgerbae-d2c-clothing-brand/"
+    },
+    {
+      "slug": "boba-bhai-s4-e24",
+      "brandName": "Boba Bhai",
+      "status": "enriched",
+      "founders": 1,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/boba-bhai-k-pop-qsr-brand/"
+    },
+    {
+      "slug": "hexafun-s4-e24",
+      "brandName": "Hexafun",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/hexafun-lifestyle-accessories-brand/"
+    },
+    {
+      "slug": "repeat-gud-s4-e25",
+      "brandName": "Repeat Gud",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "skate-supply-india-s4-e25",
+      "brandName": "Skate Supply India",
+      "status": "enriched",
+      "founders": 2,
+      "features": 4,
+      "sourceUrl": "https://sharktank-india.com/skate-supply-india-skateboard-distributor-in-india/"
+    },
+    {
+      "slug": "utopian-drinks-s4-e25",
+      "brandName": "Utopian Drinks",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "gofig-s4-e26",
+      "brandName": "GOFIG",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "joyspoon-s4-e26",
+      "brandName": "Joyspoon",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "bambinos-s4-e26",
+      "brandName": "bambinos",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "fundoo-labs-s4-e27",
+      "brandName": "Fundoo Labs",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "gaon-s4-e27",
+      "brandName": "Gaon",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "eri-weave-s4-e27",
+      "brandName": "Eri Weave",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "paleoo-bakes-s4-e28",
+      "brandName": "Paleoo Bakes",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "neura-sim-s4-e28",
+      "brandName": "Neura Sim",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "offmint-s4-e28",
+      "brandName": "Offmint",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "chokhat-s4-e29",
+      "brandName": "Chokhat",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "zenma-coffee-s4-e29",
+      "brandName": "Zenma Coffee",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-ele-fant-s4-e29",
+      "brandName": "The Ele Fant",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "better-nutrition-s4-e30",
+      "brandName": "Better Nutrition",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "pinq-polka-s4-e30",
+      "brandName": "Pinq Polka",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "vibrasense-s4-e30",
+      "brandName": "Vibrasense",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "near-book-s4-e31",
+      "brandName": "Near Book",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "memotag-s4-e31",
+      "brandName": "Memotag",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "klimate-s4-e31",
+      "brandName": "Klimate",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "health-fab-s4-e32",
+      "brandName": "Health Fab",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "pie-matrix-s4-e32",
+      "brandName": "Pie Matrix",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sudathi-s4-e32",
+      "brandName": "Sudathi",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "moderate-s4-e33",
+      "brandName": "Moderate",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "hire-for-care-s4-e33",
+      "brandName": "Hire For Care",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "dream-smile-s4-e33",
+      "brandName": "Dream Smile",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "madmix-s4-e34",
+      "brandName": "Madmix",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "palmonas-s4-e34",
+      "brandName": "Palmonas",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "mkpower-and-mobility-s4-e34",
+      "brandName": "MKPower And Mobility",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nidhi-s-grandmaa-secret-s4-e35",
+      "brandName": "Nidhi's Grandmaa Secret",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "solnce-s4-e35",
+      "brandName": "Solnce",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "born-good-s4-e35",
+      "brandName": "Born Good",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "dorabi-and-amili-s4-e36",
+      "brandName": "Dorabi And Amili",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "zebra-learn-s4-e36",
+      "brandName": "Zebra Learn",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "exclusive-lane-s4-e36",
+      "brandName": "Exclusive Lane",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "medial-s4-e37",
+      "brandName": "Medial",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "panchal-dairy-s4-e37",
+      "brandName": "Panchal Dairy",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "music-pandit-s4-e37",
+      "brandName": "Music Pandit",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "cograd-s4-e38",
+      "brandName": "Cograd",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "eat-better-co-s4-e38",
+      "brandName": "Eat Better Co",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "earthful-s4-e38",
+      "brandName": "Earthful",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "trajectory-s4-e39",
+      "brandName": "Trajectory",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kavi-the-poetry-art-project-s4-e39",
+      "brandName": "Kavi The Poetry-Art Project",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "f2df-s4-e39",
+      "brandName": "F2DF",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sugar-strings-ai-s4-e40",
+      "brandName": "Sugar Strings.ai",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "moms-home-s4-e40",
+      "brandName": "Moms Home",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "catwalk-s4-e40",
+      "brandName": "Catwalk",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "beautywise-s4-e41",
+      "brandName": "Beautywise",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "ivory-s4-e41",
+      "brandName": "Ivory",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-house-party-by-savar-s4-e41",
+      "brandName": "The House Party By Savar",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "glow-glossary-s4-e42",
+      "brandName": "Glow Glossary",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "singh-dental-care-s4-e42",
+      "brandName": "Singh Dental Care",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "tribal-veda-s4-e42",
+      "brandName": "Tribal Veda",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "anuvad-s4-e43",
+      "brandName": "Anuvad",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "fitelo-s4-e43",
+      "brandName": "Fitelo",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nanighar-s4-e43",
+      "brandName": "Nanighar",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "good-monk-s4-e44",
+      "brandName": "Good Monk",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "artbuzz-s4-e44",
+      "brandName": "Artbuzz",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "tulua-s4-e44",
+      "brandName": "Tulua",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "taffykids-s4-e45",
+      "brandName": "Taffykids",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "whale-wearables-s4-e45",
+      "brandName": "Whale Wearables",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "zingavita-s4-e45",
+      "brandName": "Zingavita",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "dhaaga-life-s4-e45",
+      "brandName": "Dhaaga Life",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "tileskraft-s4-e46",
+      "brandName": "Tileskraft",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "krishnsakhi-s4-e46",
+      "brandName": "Krishnsakhi",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "bore-charger-s4-e46",
+      "brandName": "Bore Charger",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "super-bolter-s4-e47",
+      "brandName": "Super Bolter",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "hive-school-s4-e47",
+      "brandName": "Hive School",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "tintbox-s4-e47",
+      "brandName": "Tintbox",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "easy-rugs-s4-e48",
+      "brandName": "Easy Rugs",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "styles-try-s4-e48",
+      "brandName": "Styles Try",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "quitci-s4-e48",
+      "brandName": "Quitci",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "fit-feast-s4-e49",
+      "brandName": "Fit Feast",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-bear-house-s4-e49",
+      "brandName": "The Bear House",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "urban-animal-s4-e49",
+      "brandName": "Urban Animal",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nooky-s4-e50",
+      "brandName": "Nooky",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "subculture-s4-e50",
+      "brandName": "Subculture",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "woodsmen-s4-e50",
+      "brandName": "Woodsmen",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "bhavisya-plast-s4-e51",
+      "brandName": "Bhavisya Plast",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "ecoil-s4-e51",
+      "brandName": "Ecoil",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "rescript-s4-e51",
+      "brandName": "Rescript",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "tickle-your-art-s4-e52",
+      "brandName": "Tickle Your Art",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "symbionic-s4-e52",
+      "brandName": "Symbionic",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "xlcinema-s4-e52",
+      "brandName": "XLCinema",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "the-croffle-guys-s5-e1",
+      "brandName": "The Croffle Guys",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "lewisia-wellness-s5-e1",
+      "brandName": "Lewisia Wellness",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "guugly-wuugly-s5-e1",
+      "brandName": "Guugly Wuugly",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "emo-mee-s5-e2",
+      "brandName": "EMo Mee",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "capture-atrip-s5-e2",
+      "brandName": "Capture ATrip",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "loopie-s5-e2",
+      "brandName": "Loopie",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "save-sage-s5-e3",
+      "brandName": "Save Sage",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "kalam-labs-s5-e3",
+      "brandName": "Kalam Labs",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "panteazy-s5-e3",
+      "brandName": "Panteazy",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "goat-life-s5-e4",
+      "brandName": "Goat Life",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "planyt-s5-e4",
+      "brandName": "Planyt",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "avishkaar-s5-e4",
+      "brandName": "Avishkaar",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "emori-s5-e5",
+      "brandName": "Emori",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "true-diamond-s5-e5",
+      "brandName": "True Diamond",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "smylo-s5-e6",
+      "brandName": "Smylo",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "nootie-s5-e6",
+      "brandName": "Nootie",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "pistabarfi-s5-e7",
+      "brandName": "Pistabarfi",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "corel-lifecare-s5-e7",
+      "brandName": "Corel Lifecare",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "vryse-s5-e7",
+      "brandName": "vryse",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "my-pb-s5-e8",
+      "brandName": "My PB",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "x-step-s5-e8",
+      "brandName": "x STEP",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "truth-and-hair-s5-e8",
+      "brandName": "Truth And Hair",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "meta-fashion-s5-e9",
+      "brandName": "Meta Fashion",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "japam-s5-e9",
+      "brandName": "Japam",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "zen-barefoot-s5-e9",
+      "brandName": "Zen Barefoot",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "ridev-s5-e10",
+      "brandName": "RIDEV",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "stroom-s5-e10",
+      "brandName": "Stroom",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "tbfo-s5-e10",
+      "brandName": "TBFO",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "neurapexai-s5-e11",
+      "brandName": "Neurapexai",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "wrestlefanent-s5-e11",
+      "brandName": "Wrestlefanent",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "ayuvya-and-imfresh-s5-e11",
+      "brandName": "Ayuvya and imfresh",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "every-morning-cartel-s5-e12",
+      "brandName": "Every morning cartel",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "cinefai-studios-s5-e12",
+      "brandName": "Cinefai studios",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sampark-s5-e12",
+      "brandName": "Sampark",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sovrenn-s5-e13",
+      "brandName": "Sovrenn",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "multibagg-ai-s5-e13",
+      "brandName": "Multibagg.ai",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "uprear-build-s5-e14",
+      "brandName": "Uprear Build",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "paper-pro-s5-e14",
+      "brandName": "Paper Pro",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "cosmo-health-s5-e14",
+      "brandName": "Cosmo health",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "galli-labs-s5-e15",
+      "brandName": "Galli labs",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "twin-s5-e15",
+      "brandName": "Twin",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "rcx-light-s5-e15",
+      "brandName": "RCX light",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "awsum-s5-e16",
+      "brandName": "Awsum",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "phitku-s5-e16",
+      "brandName": "Phitku",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "9dxr-labs-s5-e16",
+      "brandName": "9DXR labs",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "pureflow-s5-e17",
+      "brandName": "Pureflow",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "get-snappy-s5-e17",
+      "brandName": "Get snappy",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "awayddings-s5-e17",
+      "brandName": "Awayddings",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "urbanwipe-s5-e18",
+      "brandName": "Urbanwipe",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "antinorm-s5-e18",
+      "brandName": "Antinorm",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sepoy-and-co-s5-e18",
+      "brandName": "Sepoy & co",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "bonkers-corner-s5-e19",
+      "brandName": "Bonkers corner",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "bubble-me-s5-e19",
+      "brandName": "Bubble me",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "out-live-s5-e19",
+      "brandName": "Out live",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "metadrive-s5-e20",
+      "brandName": "Metadrive",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "sparsh-brush-s5-e20",
+      "brandName": "Sparsh brush",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "shesha-ayurveda-s5-e20",
+      "brandName": "Shesha Ayurveda",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "cookie-cartel-s5-e21",
+      "brandName": "Cookie cartel",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "avia-litewings-s5-e21",
+      "brandName": "Avia litewings",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "aabo-ring-s5-e21",
+      "brandName": "Aabo ring",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "krvvy-s5-e22",
+      "brandName": "Krvvy",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "invogue-s5-e22",
+      "brandName": "Invogue",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "taasha-craft-s5-e23",
+      "brandName": "Taasha craft",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "mishmash-naturals-s5-e23",
+      "brandName": "Mishmash naturals",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "indian-school-of-calisthenics-s5-e23",
+      "brandName": "Indian school of calisthenics",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "wholeleaf-s5-e24",
+      "brandName": "Wholeleaf",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "chewie-by-mankomb-s5-e24",
+      "brandName": "Chewie by Mankomb",
+      "status": "fallback-summary"
+    },
+    {
+      "slug": "madrasi-kaapi-house-s5-e24",
+      "brandName": "Madrasi kaapi house",
+      "status": "fallback-summary"
+    }
+  ]
+}
